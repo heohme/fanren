@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795944133534,
+  "generatedAt": 1795981183161,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
@@ -13,7 +13,7 @@
     "同人创作"
   ],
   "counts": {
-    "人物志": 1,
+    "人物志": 2,
     "剧情二创": 4,
     "趣味整活": 6,
     "混剪手书": 5,
@@ -38,17 +38,18 @@
       "BV1ffMM6VEb2",
       "BV1gGinBaE1z",
       "BV1LZVZ6dEch",
-      "BV16nABzPEmQ",
       "BV1fJr3BYExB",
+      "BV16nABzPEmQ",
       "BV13SK46jE3f",
       "BV1gjEr6EErF",
       "BV1rMWDzpEz5",
       "BV1omgx6aEvq",
       "BV19w4m1X7xU",
+      "BV1PLSwYLEqX",
       "BV1QGebziE1r",
       "BV1UCYvz1ELN",
       "BV14KS3YGEk9",
-      "BV1PLSwYLEqX",
+      "BV1Z6uKzQEXg",
       "BV16m4y1M7Gz",
       "BV1684y1k7TA",
       "BV1V9AUzHEzJ"
@@ -450,6 +451,38 @@
       ]
     },
     {
+      "id": "BV1fJr3BYExB",
+      "bvid": "BV1fJr3BYExB",
+      "title": "【凡人修仙传/韩立中心同人手书】众山小",
+      "description": "凡人停更 我念头不通达了\n特此奉上\nmusic：众山小-冯子晨\n\n前前后后画了将近60个小时，，从头开始构思故事性手书的分镜实在是对自己一次新的挑战，凡人衣服都太精致了为了画好人物的特征和细节对着模型研究了很久，肯定还有很多瑕疵，所幸最后还是做出了大概满意的效果，希望大家看的开心",
+      "cover": "https://i1.hdslb.com/bfs/archive/32dbf6b451f199678b96635094558fc90c945b41.jpg",
+      "url": "http://www.bilibili.com/video/av115867748663992",
+      "upId": "332703426",
+      "upName": "XbadR",
+      "play": 137445,
+      "pubTime": 1768001727000,
+      "duration": "1:4",
+      "category": "混剪手书",
+      "confidence": 0.95,
+      "classificationSource": "model",
+      "classificationReason": "该视频为《凡人修仙传》韩立中心同人手书，有明确原创分镜与故事性，属于优质二创",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "recommend",
+      "score": 69,
+      "lane": "archive",
+      "firstSeenAt": 1784281357983,
+      "lastSeenAt": 1794823615019,
+      "sourceQueries": [
+        "legacy-published",
+        "凡人修仙传 混剪 手书"
+      ],
+      "discoveryModes": [
+        "history"
+      ]
+    },
+    {
       "id": "BV16nABzPEmQ",
       "bvid": "BV16nABzPEmQ",
       "title": "韩立和紫灵的凡人生活",
@@ -476,38 +509,6 @@
       "sourceQueries": [
         "韩立 二创",
         "凡人修仙传 二创"
-      ],
-      "discoveryModes": [
-        "history"
-      ]
-    },
-    {
-      "id": "BV1fJr3BYExB",
-      "bvid": "BV1fJr3BYExB",
-      "title": "【凡人修仙传/韩立中心同人手书】众山小",
-      "description": "凡人停更 我念头不通达了\n特此奉上\nmusic：众山小-冯子晨\n\n前前后后画了将近60个小时，，从头开始构思故事性手书的分镜实在是对自己一次新的挑战，凡人衣服都太精致了为了画好人物的特征和细节对着模型研究了很久，肯定还有很多瑕疵，所幸最后还是做出了大概满意的效果，希望大家看的开心",
-      "cover": "https://i1.hdslb.com/bfs/archive/32dbf6b451f199678b96635094558fc90c945b41.jpg",
-      "url": "http://www.bilibili.com/video/av115867748663992",
-      "upId": "332703426",
-      "upName": "XbadR",
-      "play": 137445,
-      "pubTime": 1768001727000,
-      "duration": "1:4",
-      "category": "混剪手书",
-      "confidence": 0.95,
-      "classificationSource": "model",
-      "classificationReason": "该视频为《凡人修仙传》韩立中心同人手书，有明确原创分镜与故事性，属于优质二创",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "recommend",
-      "score": 68,
-      "lane": "archive",
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 混剪 手书"
       ],
       "discoveryModes": [
         "history"
@@ -636,7 +637,7 @@
       "score": 64,
       "lane": "archive",
       "firstSeenAt": 1784868982615,
-      "lastSeenAt": 1795944133534,
+      "lastSeenAt": 1795981183161,
       "sourceQueries": [
         "凡人修仙传 二创",
         "凡人官方二创大会",
@@ -675,6 +676,37 @@
       "sourceQueries": [
         "凡人修仙传 混剪 手书",
         "凡人修仙传 配音 翻唱"
+      ],
+      "discoveryModes": [
+        "history"
+      ]
+    },
+    {
+      "id": "BV1PLSwYLEqX",
+      "bvid": "BV1PLSwYLEqX",
+      "title": "这命，他认吗?",
+      "description": "@凡人修仙传动画连续剧 \n他，不服天理，不信天命。\n他，一往无前，万难不屈。\n\nBGM：《宇宙尽头的碎片》夜魔知晏 \n            《Titan》\n旁白声音来自于《凡人修仙传》动画中，红尘劫里的下棋老者的AI生成\n“也许真正的他早就死在了那座岛上”，这句只是为了增加旁白讲故事的氛围，没有意指他遭难前后对比好与不好，莫要误会。",
+      "cover": "https://i2.hdslb.com/bfs/archive/e1be1fc56fcb218c4c3b62c4e47b8964450112e4.jpg",
+      "url": "http://www.bilibili.com/video/av113509694246568",
+      "upId": "589353391",
+      "upName": "学不会锅包肉",
+      "play": 198679,
+      "pubTime": 1732021310000,
+      "duration": "3:21",
+      "category": "同人创作",
+      "confidence": 0.85,
+      "classificationSource": "model",
+      "classificationReason": "该视频为基于《凡人修仙传》动画内容的二次创作，通过旁白营造氛围",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 61,
+      "lane": "archive",
+      "firstSeenAt": 1793613221173,
+      "lastSeenAt": 1794219216132,
+      "sourceQueries": [
+        "凡人修仙传 混剪 手书"
       ],
       "discoveryModes": [
         "history"
@@ -775,31 +807,31 @@
       ]
     },
     {
-      "id": "BV1PLSwYLEqX",
-      "bvid": "BV1PLSwYLEqX",
-      "title": "这命，他认吗?",
-      "description": "@凡人修仙传动画连续剧 \n他，不服天理，不信天命。\n他，一往无前，万难不屈。\n\nBGM：《宇宙尽头的碎片》夜魔知晏 \n            《Titan》\n旁白声音来自于《凡人修仙传》动画中，红尘劫里的下棋老者的AI生成\n“也许真正的他早就死在了那座岛上”，这句只是为了增加旁白讲故事的氛围，没有意指他遭难前后对比好与不好，莫要误会。",
-      "cover": "https://i2.hdslb.com/bfs/archive/e1be1fc56fcb218c4c3b62c4e47b8964450112e4.jpg",
-      "url": "http://www.bilibili.com/video/av113509694246568",
-      "upId": "589353391",
-      "upName": "学不会锅包肉",
-      "play": 198679,
-      "pubTime": 1732021310000,
-      "duration": "3:21",
-      "category": "同人创作",
-      "confidence": 0.85,
+      "id": "BV1Z6uKzQEXg",
+      "bvid": "BV1Z6uKzQEXg",
+      "title": "【元 瑶 第 一 视 角 自 述】——凡人修仙传人物志解析",
+      "description": "续上凡人……\n审核大大求通过求推←_←\n★喜欢的道友给个三联吧",
+      "cover": "https://i1.hdslb.com/bfs/archive/ee1d99bc0f7ba1bbbd91c47675ba8a201417353c.jpg",
+      "url": "http://www.bilibili.com/video/av114832208630627",
+      "upId": "222851470",
+      "upName": "咕噜咕噜疾",
+      "play": 54598,
+      "pubTime": 1752200870000,
+      "duration": "5:43",
+      "category": "人物志",
+      "confidence": 0.9,
       "classificationSource": "model",
-      "classificationReason": "该视频为基于《凡人修仙传》动画内容的二次创作，通过旁白营造氛围",
-      "contentNature": "secondary_creation",
+      "classificationReason": "以元瑶第一视角进行人物志解析，属于人物专题内容",
+      "contentNature": "character_or_lore",
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
       "score": 60,
       "lane": "archive",
-      "firstSeenAt": 1793613221173,
+      "firstSeenAt": 1794219216132,
       "lastSeenAt": 1794219216132,
       "sourceQueries": [
-        "凡人修仙传 混剪 手书"
+        "凡人修仙传 人物志 设定"
       ],
       "discoveryModes": [
         "history"
