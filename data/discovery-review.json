@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1795981183161,
+  "generatedAt": 1796034731185,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
   "summary": {
     "total": 2000,
     "approved": 27,
-    "review": 58,
-    "rejected": 1915
+    "review": 57,
+    "rejected": 1916
   },
   "lanes": {
     "event_spotlight": [],
@@ -561,50 +561,6 @@
       }
     },
     {
-      "id": "BV1rMTF6pEGP",
-      "bvid": "BV1rMTF6pEGP",
-      "title": "南宫婉：两百余年未见，他竟如此猴急",
-      "description": "韩立南宫婉在线撒糖，纯属虚构 仅供娱乐",
-      "cover": "https://i0.hdslb.com/bfs/archive/a5225b80504a70a191885710861f08ce3f908ed9.jpg",
-      "url": "http://www.bilibili.com/video/av116838830768983",
-      "upId": "3546392347806403",
-      "upName": "鬼马小柒",
-      "play": 56847,
-      "pubTime": 1782819218000,
-      "duration": "2:24",
-      "category": "同人创作",
-      "confidence": 0.8,
-      "classificationSource": "model",
-      "classificationReason": "凡人修仙传同人搞笑剧情创作内容",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 59,
-      "lane": null,
-      "firstSeenAt": 1789799619041,
-      "lastSeenAt": 1793001866080,
-      "sourceQueries": [
-        "南宫婉 二创",
-        "凡人修仙传 MMD 同人动画",
-        "韩立 二创"
-      ],
-      "discoveryModes": [
-        "fresh",
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 56847,
-        "like": 0,
-        "coin": 0,
-        "favorite": 240,
-        "reply": 0,
-        "danmaku": 119
-      }
-    },
-    {
       "id": "BV12MziYDEpZ",
       "bvid": "BV12MziYDEpZ",
       "title": "【翻唱】和原唱声音超像的『凡人』【凡人修仙传】",
@@ -942,6 +898,48 @@
       }
     },
     {
+      "id": "BV1KWfhB5EAY",
+      "bvid": "BV1KWfhB5EAY",
+      "title": "韩立：这才是一个合格的侍妾！",
+      "description": "-",
+      "cover": "https://i0.hdslb.com/bfs/archive/64bff09b15ec0fcc7097428ebc3ebdea8f511e72.jpg",
+      "url": "http://www.bilibili.com/video/av116131754934557",
+      "upId": "617376417",
+      "upName": "韩廷s",
+      "play": 140208,
+      "pubTime": 1772030181000,
+      "duration": "1:39",
+      "category": "趣味整活",
+      "confidence": 0.7,
+      "classificationSource": "model",
+      "classificationReason": "基于凡人修仙传的趣味整活类二次创作内容",
+      "contentNature": "secondary_creation",
+      "originality": "light_edit",
+      "eventTag": null,
+      "creatorPotential": "one_off",
+      "score": 56,
+      "lane": null,
+      "firstSeenAt": 1793001866080,
+      "lastSeenAt": 1795432186527,
+      "sourceQueries": [
+        "韩立 二创",
+        "南宫婉 二创"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "疑似轻度剪辑，需人工确认原创性",
+      "stats": {
+        "play": 140208,
+        "like": 9500,
+        "coin": 1185,
+        "favorite": 7147,
+        "reply": 431,
+        "danmaku": 112
+      }
+    },
+    {
       "id": "BV1bMJCzvEBm",
       "bvid": "BV1bMJCzvEBm",
       "title": "凡人修仙传世界观：基础设定和升级体系是如何逐渐完善的？",
@@ -1066,48 +1064,6 @@
         "favorite": 9,
         "reply": 6,
         "danmaku": 6
-      }
-    },
-    {
-      "id": "BV1KWfhB5EAY",
-      "bvid": "BV1KWfhB5EAY",
-      "title": "韩立：这才是一个合格的侍妾！",
-      "description": "-",
-      "cover": "https://i0.hdslb.com/bfs/archive/64bff09b15ec0fcc7097428ebc3ebdea8f511e72.jpg",
-      "url": "http://www.bilibili.com/video/av116131754934557",
-      "upId": "617376417",
-      "upName": "韩廷s",
-      "play": 140208,
-      "pubTime": 1772030181000,
-      "duration": "1:39",
-      "category": "趣味整活",
-      "confidence": 0.7,
-      "classificationSource": "model",
-      "classificationReason": "基于凡人修仙传的趣味整活类二次创作内容",
-      "contentNature": "secondary_creation",
-      "originality": "light_edit",
-      "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 55,
-      "lane": null,
-      "firstSeenAt": 1793001866080,
-      "lastSeenAt": 1795432186527,
-      "sourceQueries": [
-        "韩立 二创",
-        "南宫婉 二创"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "疑似轻度剪辑，需人工确认原创性",
-      "stats": {
-        "play": 140208,
-        "like": 9500,
-        "coin": 1185,
-        "favorite": 7147,
-        "reply": 431,
-        "danmaku": 112
       }
     },
     {
@@ -1306,7 +1262,7 @@
       "score": 54,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1795687511100,
+      "lastSeenAt": 1796034731185,
       "sourceQueries": [
         "凡人修仙传 MMD 同人动画"
       ],
@@ -1679,7 +1635,7 @@
       "score": 51,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1795602310829,
+      "lastSeenAt": 1796034731185,
       "sourceQueries": [
         "凡人修仙传 法宝 功法 人物"
       ],
@@ -1694,47 +1650,6 @@
         "coin": 1,
         "favorite": 5,
         "reply": 3,
-        "danmaku": 0
-      }
-    },
-    {
-      "id": "BV1DASHBeE2X",
-      "bvid": "BV1DASHBeE2X",
-      "title": "凡人修仙传最新仙侣法宝搭配",
-      "description": "凡人修仙传最新仙侣法宝搭配",
-      "cover": "https://i2.hdslb.com/bfs/archive/7e193a3b66586b42bc0b63fa7b4f2fa5a489dc0e.jpg",
-      "url": "http://www.bilibili.com/video/av115647346446746",
-      "upId": "678872453",
-      "upName": "凡人修仙传王老魔",
-      "play": 281,
-      "pubTime": 1764638712000,
-      "duration": "5:34",
-      "category": "人物志",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "凡人修仙传最新仙侣法宝搭配的专题内容",
-      "contentNature": "character_or_lore",
-      "originality": "original",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 50,
-      "lane": null,
-      "firstSeenAt": 1785132335284,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 281,
-        "like": 0,
-        "coin": 0,
-        "favorite": 3,
-        "reply": 0,
         "danmaku": 0
       }
     },
@@ -1792,6 +1707,47 @@
       }
     },
     {
+      "id": "BV13TEDzxEJQ",
+      "bvid": "BV13TEDzxEJQ",
+      "title": "凡人修仙传法宝解析之风雷翅！",
+      "description": "-",
+      "cover": "https://i0.hdslb.com/bfs/archive/c790e902d5f4da761165499b00bc268b7a9dee89.jpg",
+      "url": "http://www.bilibili.com/video/av114532668153695",
+      "upId": "3546845114533899",
+      "upName": "清水-动漫",
+      "play": 14635,
+      "pubTime": 1747630008000,
+      "duration": "2:13",
+      "category": "人物志",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "该内容围绕凡人修仙传法宝风雷翅展开专题内容",
+      "contentNature": "character_or_lore",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "recommend",
+      "score": 49,
+      "lane": null,
+      "firstSeenAt": 1785132335284,
+      "lastSeenAt": 1794219216132,
+      "sourceQueries": [
+        "凡人修仙传 法宝 功法 人物"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "人物/设定内容不足 3 分钟，需确认不是竖屏剪辑",
+      "stats": {
+        "play": 14635,
+        "like": 0,
+        "coin": 0,
+        "favorite": 55,
+        "reply": 0,
+        "danmaku": 11
+      }
+    },
+    {
       "id": "BV1sHRUYsETy",
       "bvid": "BV1sHRUYsETy",
       "title": "《凡人修仙传》你最喜欢韩立哪些功法或法宝？",
@@ -1814,7 +1770,7 @@
       "score": 49,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1795602310829,
+      "lastSeenAt": 1796034731185,
       "sourceQueries": [
         "凡人修仙传 法宝 功法 人物"
       ],
@@ -1829,6 +1785,47 @@
         "coin": 0,
         "favorite": 4,
         "reply": 4,
+        "danmaku": 0
+      }
+    },
+    {
+      "id": "BV1DASHBeE2X",
+      "bvid": "BV1DASHBeE2X",
+      "title": "凡人修仙传最新仙侣法宝搭配",
+      "description": "凡人修仙传最新仙侣法宝搭配",
+      "cover": "https://i2.hdslb.com/bfs/archive/7e193a3b66586b42bc0b63fa7b4f2fa5a489dc0e.jpg",
+      "url": "http://www.bilibili.com/video/av115647346446746",
+      "upId": "678872453",
+      "upName": "凡人修仙传王老魔",
+      "play": 281,
+      "pubTime": 1764638712000,
+      "duration": "5:34",
+      "category": "人物志",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "凡人修仙传最新仙侣法宝搭配的专题内容",
+      "contentNature": "character_or_lore",
+      "originality": "original",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 49,
+      "lane": null,
+      "firstSeenAt": 1785132335284,
+      "lastSeenAt": 1794823615019,
+      "sourceQueries": [
+        "凡人修仙传 法宝 功法 人物"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 281,
+        "like": 0,
+        "coin": 0,
+        "favorite": 3,
+        "reply": 0,
         "danmaku": 0
       }
     },
@@ -2008,47 +2005,6 @@
       }
     },
     {
-      "id": "BV13TEDzxEJQ",
-      "bvid": "BV13TEDzxEJQ",
-      "title": "凡人修仙传法宝解析之风雷翅！",
-      "description": "-",
-      "cover": "https://i0.hdslb.com/bfs/archive/c790e902d5f4da761165499b00bc268b7a9dee89.jpg",
-      "url": "http://www.bilibili.com/video/av114532668153695",
-      "upId": "3546845114533899",
-      "upName": "清水-动漫",
-      "play": 14635,
-      "pubTime": 1747630008000,
-      "duration": "2:13",
-      "category": "人物志",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "该内容围绕凡人修仙传法宝风雷翅展开专题内容",
-      "contentNature": "character_or_lore",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "recommend",
-      "score": 48,
-      "lane": null,
-      "firstSeenAt": 1785132335284,
-      "lastSeenAt": 1794219216132,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "人物/设定内容不足 3 分钟，需确认不是竖屏剪辑",
-      "stats": {
-        "play": 14635,
-        "like": 0,
-        "coin": 0,
-        "favorite": 55,
-        "reply": 0,
-        "danmaku": 11
-      }
-    },
-    {
       "id": "BV18k4y1F7Tu",
       "bvid": "BV18k4y1F7Tu",
       "title": "凡人功法合集",
@@ -2178,51 +2134,6 @@
       }
     },
     {
-      "id": "BV1PecLzuErc",
-      "bvid": "BV1PecLzuErc",
-      "title": "Seedance2.0 韩立紫灵宋玉柳玉深夜开一局P2",
-      "description": "未完待续，持续更新中~",
-      "cover": "https://i2.hdslb.com/bfs/archive/e83946b7243557330d22fc5e94a06cad098464b3.jpg",
-      "url": "http://www.bilibili.com/video/av116060854423394",
-      "upId": "642313631",
-      "upName": "TL0U",
-      "play": 66770,
-      "pubTime": 1770948207000,
-      "duration": "0:54",
-      "category": "趣味整活",
-      "confidence": 0.7,
-      "classificationSource": "model",
-      "classificationReason": "以凡人修仙传角色为原型创作的趣味游戏整活内容",
-      "contentNature": "secondary_creation",
-      "originality": "light_edit",
-      "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 47,
-      "lane": null,
-      "firstSeenAt": 1787542424325,
-      "lastSeenAt": 1793001866080,
-      "sourceQueries": [
-        "凡人修仙传 MMD 同人动画",
-        "凡人修仙传 法宝 功法 人物",
-        "韩立 二创",
-        "凡人修仙传 二创",
-        "凡人修仙传 同人"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "疑似轻度剪辑，需人工确认原创性",
-      "stats": {
-        "play": 66770,
-        "like": 0,
-        "coin": 0,
-        "favorite": 642,
-        "reply": 0,
-        "danmaku": 16
-      }
-    },
-    {
       "id": "BV1hL41157kk",
       "bvid": "BV1hL41157kk",
       "title": "凡人修仙传：辛如音人物志，龙吟之质的阵法天才，她的结局如何？",
@@ -2302,6 +2213,47 @@
         "favorite": 26,
         "reply": 0,
         "danmaku": 2
+      }
+    },
+    {
+      "id": "BV1kjrpBNEwK",
+      "bvid": "BV1kjrpBNEwK",
+      "title": "凡人八大修炼体系全解析！韩老魔身兼数派，到底算哪一种修士？《凡人修仙传》",
+      "description": "",
+      "cover": "https://i1.hdslb.com/bfs/archive/9af11bce8ca77d0a89721b3be09ae51feba55006.jpg",
+      "url": "http://www.bilibili.com/video/av115892780275613",
+      "upId": "490056685",
+      "upName": "夜半流火",
+      "play": 91991,
+      "pubTime": 1768383743000,
+      "duration": "9:35",
+      "category": "人物志",
+      "confidence": 0.8,
+      "classificationSource": "model",
+      "classificationReason": "围绕凡人修仙传的修炼体系展开专题内容",
+      "contentNature": "character_or_lore",
+      "originality": "light_edit",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 45,
+      "lane": null,
+      "firstSeenAt": 1794219216132,
+      "lastSeenAt": 1794219216132,
+      "sourceQueries": [
+        "凡人修仙传 法宝 功法 人物"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "疑似轻度剪辑，需人工确认原创性",
+      "stats": {
+        "play": 91991,
+        "like": 1898,
+        "coin": 108,
+        "favorite": 864,
+        "reply": 349,
+        "danmaku": 203
       }
     },
     {
