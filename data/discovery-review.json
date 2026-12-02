@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796148138284,
+  "generatedAt": 1796253601548,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
@@ -33,10 +33,10 @@
       "BV13SK46jE3f",
       "BV1rMWDzpEz5",
       "BV1omgx6aEvq",
+      "BV19w4m1X7xU",
       "BV1QGebziE1r",
       "BV14KS3YGEk9",
       "BV1bMJCzvEBm",
-      "BV19w4m1X7xU",
       "BV1MsarzFEoz",
       "BV1PLSwYLEqX",
       "BV1UCYvz1ELN",
@@ -1873,88 +1873,6 @@
       }
     },
     {
-      "id": "BV1sHRUYsETy",
-      "bvid": "BV1sHRUYsETy",
-      "title": "《凡人修仙传》你最喜欢韩立哪些功法或法宝？",
-      "description": "-",
-      "cover": "https://i2.hdslb.com/bfs/archive/c31bba4ec127582b15ac072ad70cc7f54e28c565.jpg",
-      "url": "http://www.bilibili.com/video/av114296713380874",
-      "upId": "2036844700",
-      "upName": "喜欢文史的猫头鹰",
-      "play": 1168,
-      "pubTime": 1744029655000,
-      "duration": "3:42",
-      "category": "人物志",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "围绕凡人修仙传功法、法宝展开的主题讨论内容",
-      "contentNature": "character_or_lore",
-      "originality": "original",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 49,
-      "lane": null,
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1796034731185,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物"
-      ],
-      "discoveryModes": [
-        "fresh"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 1168,
-        "like": 21,
-        "coin": 0,
-        "favorite": 4,
-        "reply": 4,
-        "danmaku": 0
-      }
-    },
-    {
-      "id": "BV1DASHBeE2X",
-      "bvid": "BV1DASHBeE2X",
-      "title": "凡人修仙传最新仙侣法宝搭配",
-      "description": "凡人修仙传最新仙侣法宝搭配",
-      "cover": "https://i2.hdslb.com/bfs/archive/7e193a3b66586b42bc0b63fa7b4f2fa5a489dc0e.jpg",
-      "url": "http://www.bilibili.com/video/av115647346446746",
-      "upId": "678872453",
-      "upName": "凡人修仙传王老魔",
-      "play": 281,
-      "pubTime": 1764638712000,
-      "duration": "5:34",
-      "category": "人物志",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "凡人修仙传最新仙侣法宝搭配的专题内容",
-      "contentNature": "character_or_lore",
-      "originality": "original",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 49,
-      "lane": null,
-      "firstSeenAt": 1785132335284,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 281,
-        "like": 0,
-        "coin": 0,
-        "favorite": 3,
-        "reply": 0,
-        "danmaku": 0
-      }
-    },
-    {
       "id": "BV12o4y1U7Mu",
       "bvid": "BV12o4y1U7Mu",
       "title": "一剑诛魔灭仙！！ 韩立最强法宝盘点【凡人修仙传法宝篇】",
@@ -2117,6 +2035,47 @@
         "favorite": 115,
         "reply": 0,
         "danmaku": 7
+      }
+    },
+    {
+      "id": "BV1sHRUYsETy",
+      "bvid": "BV1sHRUYsETy",
+      "title": "《凡人修仙传》你最喜欢韩立哪些功法或法宝？",
+      "description": "-",
+      "cover": "https://i2.hdslb.com/bfs/archive/c31bba4ec127582b15ac072ad70cc7f54e28c565.jpg",
+      "url": "http://www.bilibili.com/video/av114296713380874",
+      "upId": "2036844700",
+      "upName": "喜欢文史的猫头鹰",
+      "play": 1168,
+      "pubTime": 1744029655000,
+      "duration": "3:42",
+      "category": "人物志",
+      "confidence": 0.85,
+      "classificationSource": "model",
+      "classificationReason": "围绕凡人修仙传功法、法宝展开的主题讨论内容",
+      "contentNature": "character_or_lore",
+      "originality": "original",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 48,
+      "lane": null,
+      "firstSeenAt": 1784281357983,
+      "lastSeenAt": 1796034731185,
+      "sourceQueries": [
+        "凡人修仙传 法宝 功法 人物"
+      ],
+      "discoveryModes": [
+        "fresh"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 1168,
+        "like": 21,
+        "coin": 0,
+        "favorite": 4,
+        "reply": 4,
+        "danmaku": 0
       }
     },
     {
@@ -2322,7 +2281,7 @@
       "score": 47,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1796148138284,
+      "lastSeenAt": 1796253601548,
       "sourceQueries": [
         "凡人修仙传 混剪 手书"
       ],
@@ -2337,6 +2296,47 @@
         "coin": 0,
         "favorite": 3,
         "reply": 1,
+        "danmaku": 0
+      }
+    },
+    {
+      "id": "BV1DASHBeE2X",
+      "bvid": "BV1DASHBeE2X",
+      "title": "凡人修仙传最新仙侣法宝搭配",
+      "description": "凡人修仙传最新仙侣法宝搭配",
+      "cover": "https://i2.hdslb.com/bfs/archive/7e193a3b66586b42bc0b63fa7b4f2fa5a489dc0e.jpg",
+      "url": "http://www.bilibili.com/video/av115647346446746",
+      "upId": "678872453",
+      "upName": "凡人修仙传王老魔",
+      "play": 281,
+      "pubTime": 1764638712000,
+      "duration": "5:34",
+      "category": "人物志",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "凡人修仙传最新仙侣法宝搭配的专题内容",
+      "contentNature": "character_or_lore",
+      "originality": "original",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 47,
+      "lane": null,
+      "firstSeenAt": 1785132335284,
+      "lastSeenAt": 1794823615019,
+      "sourceQueries": [
+        "凡人修仙传 法宝 功法 人物"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 281,
+        "like": 0,
+        "coin": 0,
+        "favorite": 3,
+        "reply": 0,
         "danmaku": 0
       }
     },
