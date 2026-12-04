@@ -1,12 +1,12 @@
 {
-  "generatedAt": 1796253601548,
+  "generatedAt": 1796351442227,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
   "summary": {
     "total": 2000,
-    "approved": 26,
-    "review": 57,
+    "approved": 27,
+    "review": 56,
     "rejected": 1917
   },
   "lanes": {
@@ -17,8 +17,8 @@
     "archive": [
       "BV1LcKS67Efe",
       "BV1f1Kd66EQE",
-      "BV16Tgz6TED4",
       "BV1F33P6rEJy",
+      "BV16Tgz6TED4",
       "BV1M3TM6WEP6",
       "BV1fyjH6zEdR",
       "BV12eE16HEAa",
@@ -40,7 +40,8 @@
       "BV1MsarzFEoz",
       "BV1PLSwYLEqX",
       "BV1UCYvz1ELN",
-      "BV1684y1k7TA"
+      "BV1684y1k7TA",
+      "BV1V9AUzHEzJ"
     ]
   },
   "items": [
@@ -471,6 +472,47 @@
       }
     },
     {
+      "id": "BV1RusDz1EwM",
+      "bvid": "BV1RusDz1EwM",
+      "title": "硬核！韩立一共修炼过多少种功法？其中哪种功法最强？《凡人修仙传》",
+      "description": "配音小姐姐@东姝_",
+      "cover": "https://i1.hdslb.com/bfs/archive/20675eae6dfe3d13982176c5d7a628670d38c096.jpg",
+      "url": "http://www.bilibili.com/video/av115446690940123",
+      "upId": "400732402",
+      "upName": "骚人风希",
+      "play": 156613,
+      "pubTime": 1761577315000,
+      "duration": "10:10",
+      "category": "人物志",
+      "confidence": 0.85,
+      "classificationSource": "model",
+      "classificationReason": "围绕《凡人修仙传》韩立功法的专题内容",
+      "contentNature": "character_or_lore",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 59,
+      "lane": null,
+      "firstSeenAt": 1791192844647,
+      "lastSeenAt": 1794219216132,
+      "sourceQueries": [
+        "凡人修仙传 法宝 功法 人物"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 156613,
+        "like": 4445,
+        "coin": 575,
+        "favorite": 772,
+        "reply": 293,
+        "danmaku": 340
+      }
+    },
+    {
       "id": "BV1Z6uKzQEXg",
       "bvid": "BV1Z6uKzQEXg",
       "title": "【元 瑶 第 一 视 角 自 述】——凡人修仙传人物志解析",
@@ -591,91 +633,6 @@
         "favorite": 188,
         "reply": 15,
         "danmaku": 0
-      }
-    },
-    {
-      "id": "BV1V9AUzHEzJ",
-      "bvid": "BV1V9AUzHEzJ",
-      "title": "凡人二创：银月要做大的！",
-      "description": "祝各位道友看得开心！给自己加个油吧，希望下个作品质量能更好更持久。",
-      "cover": "https://i2.hdslb.com/bfs/archive/6b88ab917e23819daaff3c0fe296dafadec92306.jpg",
-      "url": "http://www.bilibili.com/video/av116142005813488",
-      "upId": "324830602",
-      "upName": "别离4466",
-      "play": 18055,
-      "pubTime": 1772186622000,
-      "duration": "1:36",
-      "category": "趣味整活",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "围绕凡人修仙传银月角色的趣味二创内容",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 59,
-      "lane": null,
-      "firstSeenAt": 1793613221173,
-      "lastSeenAt": 1795432186527,
-      "sourceQueries": [
-        "凡人修仙传 二创",
-        "凡人修仙传 MMD 同人动画",
-        "韩立 二创",
-        "凡人修仙传 小剧场"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 18055,
-        "like": 0,
-        "coin": 0,
-        "favorite": 283,
-        "reply": 0,
-        "danmaku": 22
-      }
-    },
-    {
-      "id": "BV1RusDz1EwM",
-      "bvid": "BV1RusDz1EwM",
-      "title": "硬核！韩立一共修炼过多少种功法？其中哪种功法最强？《凡人修仙传》",
-      "description": "配音小姐姐@东姝_",
-      "cover": "https://i1.hdslb.com/bfs/archive/20675eae6dfe3d13982176c5d7a628670d38c096.jpg",
-      "url": "http://www.bilibili.com/video/av115446690940123",
-      "upId": "400732402",
-      "upName": "骚人风希",
-      "play": 156613,
-      "pubTime": 1761577315000,
-      "duration": "10:10",
-      "category": "人物志",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "围绕《凡人修仙传》韩立功法的专题内容",
-      "contentNature": "character_or_lore",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 58,
-      "lane": null,
-      "firstSeenAt": 1791192844647,
-      "lastSeenAt": 1794219216132,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 156613,
-        "like": 4445,
-        "coin": 575,
-        "favorite": 772,
-        "reply": 293,
-        "danmaku": 340
       }
     },
     {
@@ -2267,7 +2224,7 @@
       "url": "http://www.bilibili.com/video/av116283370640478",
       "upId": "1624719374",
       "upName": "青梅说剧o",
-      "play": 916,
+      "play": 917,
       "pubTime": 1774344372000,
       "duration": "4:37",
       "category": "人物志",
@@ -2281,7 +2238,7 @@
       "score": 47,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1796253601548,
+      "lastSeenAt": 1796351442227,
       "sourceQueries": [
         "凡人修仙传 混剪 手书"
       ],
@@ -2291,7 +2248,7 @@
       "riskFlags": [],
       "policyReason": "内容可收录，但需人工复核分类或风险",
       "stats": {
-        "play": 916,
+        "play": 917,
         "like": 18,
         "coin": 0,
         "favorite": 3,
