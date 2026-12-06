@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1796549489054,
+  "generatedAt": 1796585344470,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
   "summary": {
     "total": 2000,
     "approved": 26,
-    "review": 57,
-    "rejected": 1917
+    "review": 56,
+    "rejected": 1918
   },
   "lanes": {
     "event_spotlight": [],
@@ -17,10 +17,10 @@
     "archive": [
       "BV1LcKS67Efe",
       "BV1f1Kd66EQE",
-      "BV1F33P6rEJy",
       "BV16Tgz6TED4",
-      "BV12eE16HEAa",
+      "BV1F33P6rEJy",
       "BV1fyjH6zEdR",
+      "BV12eE16HEAa",
       "BV1M3TM6WEP6",
       "BV1XMG36SEqX",
       "BV19b7p6YESX",
@@ -36,11 +36,11 @@
       "BV19w4m1X7xU",
       "BV1QGebziE1r",
       "BV14KS3YGEk9",
-      "BV1bMJCzvEBm",
       "BV1MsarzFEoz",
       "BV1PLSwYLEqX",
       "BV1UCYvz1ELN",
-      "BV1684y1k7TA"
+      "BV1684y1k7TA",
+      "BV1bMJCzvEBm"
     ]
   },
   "items": [
@@ -105,7 +105,7 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 67,
+      "score": 66,
       "lane": null,
       "firstSeenAt": 1793613221173,
       "lastSeenAt": 1795432186527,
@@ -553,47 +553,6 @@
       }
     },
     {
-      "id": "BV1knrsBgEKp",
-      "bvid": "BV1knrsBgEKp",
-      "title": "3d同人，慕沛灵大战韩立剧情版！",
-      "description": "3d同人，慕沛灵大战韩立剧情版！",
-      "cover": "https://i0.hdslb.com/bfs/archive/d5d8b57d12c2e8ebcb91ef187f20418ea282e75b.jpg",
-      "url": "http://www.bilibili.com/video/av115893635912285",
-      "upId": "3690995933776252",
-      "upName": "账号已注销",
-      "play": 30504,
-      "pubTime": 1768396647000,
-      "duration": "0:30",
-      "category": "同人创作",
-      "confidence": 0.8,
-      "classificationSource": "model",
-      "classificationReason": "凡人修仙传3D同人剧情创作内容",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 59,
-      "lane": null,
-      "firstSeenAt": 1792396995927,
-      "lastSeenAt": 1793613221173,
-      "sourceQueries": [
-        "凡人修仙传 MMD 同人动画"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 30504,
-        "like": 209,
-        "coin": 5,
-        "favorite": 188,
-        "reply": 15,
-        "danmaku": 0
-      }
-    },
-    {
       "id": "BV1V9AUzHEzJ",
       "bvid": "BV1V9AUzHEzJ",
       "title": "凡人二创：银月要做大的！",
@@ -721,32 +680,31 @@
       }
     },
     {
-      "id": "BV1nZ4y1r79E",
-      "bvid": "BV1nZ4y1r79E",
-      "title": "用日语配音打开凡人修仙传！",
-      "description": "这番太上头啦！！！赶紧冲了个pv翻配！",
-      "cover": "https://i2.hdslb.com/bfs/archive/3ac9c46b9105dd308367022f7a171226f166f0c5.jpg",
-      "url": "http://www.bilibili.com/video/av382053137",
-      "upId": "1649943",
-      "upName": "老渡鸽",
-      "play": 62031,
-      "pubTime": 1646636885000,
-      "duration": "1:36",
-      "category": "音乐配音",
-      "confidence": 0.9,
+      "id": "BV1knrsBgEKp",
+      "bvid": "BV1knrsBgEKp",
+      "title": "3d同人，慕沛灵大战韩立剧情版！",
+      "description": "3d同人，慕沛灵大战韩立剧情版！",
+      "cover": "https://i0.hdslb.com/bfs/archive/d5d8b57d12c2e8ebcb91ef187f20418ea282e75b.jpg",
+      "url": "http://www.bilibili.com/video/av115893635912285",
+      "upId": "3690995933776252",
+      "upName": "账号已注销",
+      "play": 30504,
+      "pubTime": 1768396647000,
+      "duration": "0:30",
+      "category": "同人创作",
+      "confidence": 0.8,
       "classificationSource": "model",
-      "classificationReason": "用日语配音凡人修仙传内容，属于二次创作",
+      "classificationReason": "凡人修仙传3D同人剧情创作内容",
       "contentNature": "secondary_creation",
       "originality": "deep_adaptation",
       "eventTag": null,
-      "creatorPotential": "recommend",
-      "score": 57,
+      "creatorPotential": "one_off",
+      "score": 58,
       "lane": null,
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1794823615019,
+      "firstSeenAt": 1792396995927,
+      "lastSeenAt": 1793613221173,
       "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 配音 翻唱"
+        "凡人修仙传 MMD 同人动画"
       ],
       "discoveryModes": [
         "history"
@@ -754,12 +712,12 @@
       "riskFlags": [],
       "policyReason": "内容可收录，但需人工复核分类或风险",
       "stats": {
-        "play": 62031,
-        "like": 1524,
-        "coin": 76,
-        "favorite": 97,
-        "reply": 226,
-        "danmaku": 139
+        "play": 30504,
+        "like": 209,
+        "coin": 5,
+        "favorite": 188,
+        "reply": 15,
+        "danmaku": 0
       }
     },
     {
@@ -933,6 +891,48 @@
       }
     },
     {
+      "id": "BV1nZ4y1r79E",
+      "bvid": "BV1nZ4y1r79E",
+      "title": "用日语配音打开凡人修仙传！",
+      "description": "这番太上头啦！！！赶紧冲了个pv翻配！",
+      "cover": "https://i2.hdslb.com/bfs/archive/3ac9c46b9105dd308367022f7a171226f166f0c5.jpg",
+      "url": "http://www.bilibili.com/video/av382053137",
+      "upId": "1649943",
+      "upName": "老渡鸽",
+      "play": 62031,
+      "pubTime": 1646636885000,
+      "duration": "1:36",
+      "category": "音乐配音",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "用日语配音凡人修仙传内容，属于二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "recommend",
+      "score": 56,
+      "lane": null,
+      "firstSeenAt": 1784281357983,
+      "lastSeenAt": 1794823615019,
+      "sourceQueries": [
+        "legacy-published",
+        "凡人修仙传 配音 翻唱"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 62031,
+        "like": 1524,
+        "coin": 76,
+        "favorite": 97,
+        "reply": 226,
+        "danmaku": 139
+      }
+    },
+    {
       "id": "BV1qdYbzVEEN",
       "bvid": "BV1qdYbzVEEN",
       "title": "凡人修仙传：韩立140件法宝/法器   23分钟完整版（十七）",
@@ -1102,47 +1102,6 @@
       }
     },
     {
-      "id": "BV1YnxKzWEAa",
-      "bvid": "BV1YnxKzWEAa",
-      "title": "盘点那些凡人二创的冥场面，个个超越原著，被称为国漫强小作坊",
-      "description": "-",
-      "cover": "https://i2.hdslb.com/bfs/archive/08ea7e2a3f19961f739eb4516d12a8dac096fc45.jpg",
-      "url": "http://www.bilibili.com/video/av115320694050814",
-      "upId": "399483021",
-      "upName": "搞笑百宝箱",
-      "play": 74632,
-      "pubTime": 1759654496000,
-      "duration": "10:17",
-      "category": "趣味整活",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "盘点凡人修仙传二创的冥场面，属于二次创作内容",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "recommend",
-      "score": 54,
-      "lane": null,
-      "firstSeenAt": 1794219216132,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "凡人修仙传 鬼畜 整活"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 74632,
-        "like": 1332,
-        "coin": 204,
-        "favorite": 358,
-        "reply": 82,
-        "danmaku": 81
-      }
-    },
-    {
       "id": "BV1ra411e7G5",
       "bvid": "BV1ra411e7G5",
       "title": "【炼器师】和【法器、法宝】基础讲解《凡人修仙传》",
@@ -1273,6 +1232,47 @@
         "favorite": 2229,
         "reply": 87,
         "danmaku": 116
+      }
+    },
+    {
+      "id": "BV1YnxKzWEAa",
+      "bvid": "BV1YnxKzWEAa",
+      "title": "盘点那些凡人二创的冥场面，个个超越原著，被称为国漫强小作坊",
+      "description": "-",
+      "cover": "https://i2.hdslb.com/bfs/archive/08ea7e2a3f19961f739eb4516d12a8dac096fc45.jpg",
+      "url": "http://www.bilibili.com/video/av115320694050814",
+      "upId": "399483021",
+      "upName": "搞笑百宝箱",
+      "play": 74632,
+      "pubTime": 1759654496000,
+      "duration": "10:17",
+      "category": "趣味整活",
+      "confidence": 0.85,
+      "classificationSource": "model",
+      "classificationReason": "盘点凡人修仙传二创的冥场面，属于二次创作内容",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "recommend",
+      "score": 53,
+      "lane": null,
+      "firstSeenAt": 1794219216132,
+      "lastSeenAt": 1794823615019,
+      "sourceQueries": [
+        "凡人修仙传 鬼畜 整活"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 74632,
+        "like": 1332,
+        "coin": 204,
+        "favorite": 358,
+        "reply": 82,
+        "danmaku": 81
       }
     },
     {
@@ -1574,47 +1574,6 @@
       }
     },
     {
-      "id": "BV1ocs4esEPE",
-      "bvid": "BV1ocs4esEPE",
-      "title": "【凡人修仙传】凡人功法篇之《长春功》：韩立踏入仙途的启蒙功法",
-      "description": "",
-      "cover": "https://i2.hdslb.com/bfs/archive/8323db9f17c7ce3c6e573fe0505bc25c20cf2066.jpg",
-      "url": "http://www.bilibili.com/video/av113033053668765",
-      "upId": "490056685",
-      "upName": "夜半流火",
-      "play": 21153,
-      "pubTime": 1724747695000,
-      "duration": "1:27",
-      "category": "人物志",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "围绕凡人修仙传中韩立的启蒙功法《长春功》展开的专题内容",
-      "contentNature": "character_or_lore",
-      "originality": "original",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 51,
-      "lane": null,
-      "firstSeenAt": 1790585738979,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "人物/设定内容不足 3 分钟，需确认不是竖屏剪辑",
-      "stats": {
-        "play": 21153,
-        "like": 0,
-        "coin": 0,
-        "favorite": 68,
-        "reply": 0,
-        "danmaku": 3
-      }
-    },
-    {
       "id": "BV1pVKa6LErS",
       "bvid": "BV1pVKa6LErS",
       "title": "配音演员李诗萌—南宫婉，有没有发现一个问题，凡人的配音演员跟角色很像诶。",
@@ -1817,6 +1776,47 @@
         "favorite": 1044,
         "reply": 227,
         "danmaku": 76
+      }
+    },
+    {
+      "id": "BV1ocs4esEPE",
+      "bvid": "BV1ocs4esEPE",
+      "title": "【凡人修仙传】凡人功法篇之《长春功》：韩立踏入仙途的启蒙功法",
+      "description": "",
+      "cover": "https://i2.hdslb.com/bfs/archive/8323db9f17c7ce3c6e573fe0505bc25c20cf2066.jpg",
+      "url": "http://www.bilibili.com/video/av113033053668765",
+      "upId": "490056685",
+      "upName": "夜半流火",
+      "play": 21153,
+      "pubTime": 1724747695000,
+      "duration": "1:27",
+      "category": "人物志",
+      "confidence": 0.85,
+      "classificationSource": "model",
+      "classificationReason": "围绕凡人修仙传中韩立的启蒙功法《长春功》展开的专题内容",
+      "contentNature": "character_or_lore",
+      "originality": "original",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 50,
+      "lane": null,
+      "firstSeenAt": 1790585738979,
+      "lastSeenAt": 1794823615019,
+      "sourceQueries": [
+        "凡人修仙传 法宝 功法 人物"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "人物/设定内容不足 3 分钟，需确认不是竖屏剪辑",
+      "stats": {
+        "play": 21153,
+        "like": 0,
+        "coin": 0,
+        "favorite": 68,
+        "reply": 0,
+        "danmaku": 3
       }
     },
     {
@@ -2281,7 +2281,7 @@
       "score": 47,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1796549489054,
+      "lastSeenAt": 1796585344470,
       "sourceQueries": [
         "凡人修仙传 混剪 手书"
       ],
@@ -2426,47 +2426,6 @@
         "favorite": 270,
         "reply": 0,
         "danmaku": 55
-      }
-    },
-    {
-      "id": "BV1Mvb4zLE1V",
-      "bvid": "BV1Mvb4zLE1V",
-      "title": "《凡人修仙传》温天仁本命法宝天阳鎏金针（尝试画出来轻喷）",
-      "description": "物料不足逐帧截图尽量还原，多有不足还望指点和海涵",
-      "cover": "https://i1.hdslb.com/bfs/archive/99c77a4c8608b36a367daffaf365dc1c5f15d01f.jpg",
-      "url": "http://www.bilibili.com/video/av115034357241094",
-      "upId": "601730364",
-      "upName": "看b里b里的z先生",
-      "play": 1917,
-      "pubTime": 1755285088000,
-      "duration": "0:57",
-      "category": "同人创作",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "尝试绘制凡人修仙传温天仁本命法宝天阳鎏金针，属于绘画类二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 45,
-      "lane": null,
-      "firstSeenAt": 1784526884576,
-      "lastSeenAt": 1796040730666,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 1917,
-        "like": 0,
-        "coin": 0,
-        "favorite": 13,
-        "reply": 0,
-        "danmaku": 2
       }
     }
   ]
