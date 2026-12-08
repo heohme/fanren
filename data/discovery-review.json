@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1796690702422,
+  "generatedAt": 1796732399041,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
   "summary": {
     "total": 2000,
     "approved": 22,
-    "review": 61,
-    "rejected": 1917
+    "review": 60,
+    "rejected": 1918
   },
   "lanes": {
     "event_spotlight": [],
@@ -1286,7 +1286,7 @@
       "score": 54,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1796639365358,
+      "lastSeenAt": 1796732399041,
       "sourceQueries": [
         "凡人修仙传 MMD 同人动画"
       ],
@@ -1796,7 +1796,7 @@
       "score": 51,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1796549489054,
+      "lastSeenAt": 1796732399041,
       "sourceQueries": [
         "凡人修仙传 法宝 功法 人物"
       ],
@@ -2098,7 +2098,7 @@
       "score": 48,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1796549489054,
+      "lastSeenAt": 1796732399041,
       "sourceQueries": [
         "凡人修仙传 法宝 功法 人物"
       ],
@@ -2304,7 +2304,7 @@
       "score": 47,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1796690702422,
+      "lastSeenAt": 1796732399041,
       "sourceQueries": [
         "凡人修仙传 混剪 手书"
       ],
@@ -2543,47 +2543,6 @@
         "favorite": 59,
         "reply": 0,
         "danmaku": 75
-      }
-    },
-    {
-      "id": "BV1JsHvzzESn",
-      "bvid": "BV1JsHvzzESn",
-      "title": "韩立银月情侣小剧场",
-      "description": "",
-      "cover": "https://i2.hdslb.com/bfs/archive/5b5f00d61c7b93cde5956f42f66e4cd5114c4ba2.jpg",
-      "url": "http://www.bilibili.com/video/av115186442768203",
-      "upId": "1578924605",
-      "upName": "江湖好声音之华山论音",
-      "play": 6518,
-      "pubTime": 1757605739000,
-      "duration": "0:47",
-      "category": "剧情二创",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "韩立与银月的情侣小剧场，为原创剧情演绎的二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 46,
-      "lane": null,
-      "firstSeenAt": 1793613221173,
-      "lastSeenAt": 1793613221173,
-      "sourceQueries": [
-        "凡人修仙传 小剧场"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 6518,
-        "like": 0,
-        "coin": 0,
-        "favorite": 26,
-        "reply": 0,
-        "danmaku": 2
       }
     },
     {
