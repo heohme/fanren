@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796732399041,
+  "generatedAt": 1796823253569,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
@@ -15,9 +15,9 @@
   "counts": {
     "人物志": 2,
     "剧情二创": 4,
-    "趣味整活": 5,
+    "趣味整活": 6,
     "混剪手书": 5,
-    "音乐配音": 5,
+    "音乐配音": 6,
     "同人创作": 1
   },
   "lanes": {
@@ -44,9 +44,11 @@
       "BV1G2CrBLEo9",
       "BV1omgx6aEvq",
       "BV1rMWDzpEz5",
-      "BV19w4m1X7xU",
       "BV14KS3YGEk9",
+      "BV19w4m1X7xU",
+      "BV1MsarzFEoz",
       "BV16nABzPEmQ",
+      "BV1684y1k7TA",
       "BV1bMJCzvEBm"
     ]
   },
@@ -566,7 +568,7 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 64,
+      "score": 65,
       "lane": "archive",
       "firstSeenAt": 1796644818333,
       "lastSeenAt": 1796644818333,
@@ -586,7 +588,7 @@
       "url": "http://www.bilibili.com/video/av116969844049975",
       "upId": "213938643",
       "upName": "陌筱晨丶",
-      "play": 4973,
+      "play": 4975,
       "pubTime": 1784818254000,
       "duration": "1:58",
       "category": "混剪手书",
@@ -600,7 +602,7 @@
       "score": 64,
       "lane": "archive",
       "firstSeenAt": 1784868982615,
-      "lastSeenAt": 1796732399041,
+      "lastSeenAt": 1796823253569,
       "sourceQueries": [
         "凡人修仙传 二创",
         "凡人官方二创大会",
@@ -644,6 +646,38 @@
       ]
     },
     {
+      "id": "BV14KS3YGEk9",
+      "bvid": "BV14KS3YGEk9",
+      "title": "归期未有期【凡人修仙传手书/动画】",
+      "description": "人生如棋，落子无悔。\n修仙路远，一别两宽。",
+      "cover": "https://i1.hdslb.com/bfs/archive/bef4037556e57d02b10ba8ea921826cd265faab0.jpg",
+      "url": "http://www.bilibili.com/video/av113396313755549",
+      "upId": "23339444",
+      "upName": "酒碗酒碗",
+      "play": 71255,
+      "pubTime": 1730290691000,
+      "duration": "1:24",
+      "category": "混剪手书",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "凡人修仙传主题的自制手书二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "recommend",
+      "score": 61,
+      "lane": "archive",
+      "firstSeenAt": 1784281357983,
+      "lastSeenAt": 1796040730666,
+      "sourceQueries": [
+        "legacy-published",
+        "凡人修仙传 混剪 手书"
+      ],
+      "discoveryModes": [
+        "history"
+      ]
+    },
+    {
       "id": "BV19w4m1X7xU",
       "bvid": "BV19w4m1X7xU",
       "title": "韩立单曲《人生如棋，落子无悔》",
@@ -677,32 +711,31 @@
       ]
     },
     {
-      "id": "BV14KS3YGEk9",
-      "bvid": "BV14KS3YGEk9",
-      "title": "归期未有期【凡人修仙传手书/动画】",
-      "description": "人生如棋，落子无悔。\n修仙路远，一别两宽。",
-      "cover": "https://i1.hdslb.com/bfs/archive/bef4037556e57d02b10ba8ea921826cd265faab0.jpg",
-      "url": "http://www.bilibili.com/video/av113396313755549",
-      "upId": "23339444",
-      "upName": "酒碗酒碗",
-      "play": 71255,
-      "pubTime": 1730290691000,
-      "duration": "1:24",
-      "category": "混剪手书",
-      "confidence": 0.9,
+      "id": "BV1MsarzFEoz",
+      "bvid": "BV1MsarzFEoz",
+      "title": "韩立：一看这个人员配置我就知道这个群不简单。",
+      "description": "不好意思，上次的视频有点不对，稍加修改，真的费了很多心思，个人也很喜欢这期，也算是圆了自己对凡人的一个念想，希望大家能够喜欢，能够包容。感谢大家对凡人的热爱，感谢大家对国漫的包容。",
+      "cover": "https://i0.hdslb.com/bfs/archive/bf3a702d513c181bee20136955f4795ab969f0cf.jpg",
+      "url": "http://www.bilibili.com/video/av115140859010599",
+      "upId": "528005471",
+      "upName": "永远18的老刘",
+      "play": 239822,
+      "pubTime": 1756910151000,
+      "duration": "4:55",
+      "category": "趣味整活",
+      "confidence": 0.85,
       "classificationSource": "model",
-      "classificationReason": "凡人修仙传主题的自制手书二次创作",
+      "classificationReason": "基于《凡人修仙传》设定创作的趣味整活二创内容",
       "contentNature": "secondary_creation",
       "originality": "deep_adaptation",
       "eventTag": null,
-      "creatorPotential": "recommend",
+      "creatorPotential": "observe",
       "score": 60,
       "lane": "archive",
-      "firstSeenAt": 1784281357983,
+      "firstSeenAt": 1796040730666,
       "lastSeenAt": 1796040730666,
       "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 混剪 手书"
+        "凡人官方二创大会"
       ],
       "discoveryModes": [
         "history"
@@ -735,6 +768,37 @@
       "sourceQueries": [
         "韩立 二创",
         "凡人修仙传 二创"
+      ],
+      "discoveryModes": [
+        "history"
+      ]
+    },
+    {
+      "id": "BV1684y1k7TA",
+      "bvid": "BV1684y1k7TA",
+      "title": "【凡人修仙传】《落英》翻唱来啦！",
+      "description": "原唱:银临\n混音:死神\n音画分开录制的哦\n音乐平台稍后上架",
+      "cover": "https://i0.hdslb.com/bfs/archive/29213a8a45969192bdba185babe8adde38357483.jpg",
+      "url": "http://www.bilibili.com/video/av605805686",
+      "upId": "34856382",
+      "upName": "霏箬",
+      "play": 22966,
+      "pubTime": 1669971749000,
+      "duration": "4:32",
+      "category": "音乐配音",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "该内容为凡人修仙传相关歌曲的翻唱二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "recommend",
+      "score": 60,
+      "lane": "archive",
+      "firstSeenAt": 1785132335284,
+      "lastSeenAt": 1796644818333,
+      "sourceQueries": [
+        "凡人修仙传 配音 翻唱"
       ],
       "discoveryModes": [
         "history"
