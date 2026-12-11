@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796918208577,
+  "generatedAt": 1797008742990,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
@@ -17,7 +17,7 @@
     "剧情二创": 4,
     "趣味整活": 6,
     "混剪手书": 5,
-    "音乐配音": 7,
+    "音乐配音": 6,
     "同人创作": 2
   },
   "lanes": {
@@ -36,14 +36,13 @@
       "BV1fyjH6zEdR",
       "BV19b7p6YESX",
       "BV1XMG36SEqX",
-      "BV1LZVZ6dEch",
       "BV1gGinBaE1z",
       "BV1fJr3BYExB",
       "BV1gjEr6EErF",
       "BV13SK46jE3f",
       "BV1G2CrBLEo9",
-      "BV1omgx6aEvq",
       "BV1rMWDzpEz5",
+      "BV1omgx6aEvq",
       "BV14KS3YGEk9",
       "BV19w4m1X7xU",
       "BV1MsarzFEoz",
@@ -387,37 +386,6 @@
       ]
     },
     {
-      "id": "BV1LZVZ6dEch",
-      "bvid": "BV1LZVZ6dEch",
-      "title": "大学校园翻唱!《凡人修仙传》歌曲《不凡（变奏版）》",
-      "description": "即将面临毕业，在舞台上cos了最喜欢的角色，唱了最喜欢的歌曲!无憾了",
-      "cover": "https://i2.hdslb.com/bfs/archive/10664a35f2389be295ddcca0509f90c144706926.jpg",
-      "url": "http://www.bilibili.com/video/av116674112000511",
-      "upId": "3546634745022756",
-      "upName": "Cc超专业",
-      "play": 200423,
-      "pubTime": 1780305967000,
-      "duration": "3:57",
-      "category": "音乐配音",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "该视频为《凡人修仙传》歌曲的校园翻唱作品，属于音乐类二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 70,
-      "lane": "archive",
-      "firstSeenAt": 1793613221173,
-      "lastSeenAt": 1793613221173,
-      "sourceQueries": [
-        "凡人修仙传 配音 翻唱"
-      ],
-      "discoveryModes": [
-        "history"
-      ]
-    },
-    {
       "id": "BV1gGinBaE1z",
       "bvid": "BV1gGinBaE1z",
       "title": "极阴岛是我的家乡—玄骨上人",
@@ -582,41 +550,6 @@
       ]
     },
     {
-      "id": "BV1omgx6aEvq",
-      "bvid": "BV1omgx6aEvq",
-      "title": "用仙剑一的方式打开：一曲逍遥叹，半部凡人书【凡人官方二创大会】",
-      "description": "用仙剑一的方式，打开韩立的一生。\n一曲《逍遥叹》，半部《凡人》书。\n这首歌响起的时候，你心里想起了谁？",
-      "cover": "https://i1.hdslb.com/bfs/archive/137479d659ef2cfbcebc61e0355eaf4406068f97.jpg",
-      "url": "http://www.bilibili.com/video/av116969844049975",
-      "upId": "213938643",
-      "upName": "陌筱晨丶",
-      "play": 4976,
-      "pubTime": 1784818254000,
-      "duration": "1:58",
-      "category": "混剪手书",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "用仙剑一歌曲改编凡人修仙传韩立一生的混剪作品，参与官方二创大会",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": "凡人官方二创大会",
-      "creatorPotential": "recommend",
-      "score": 64,
-      "lane": "archive",
-      "firstSeenAt": 1784868982615,
-      "lastSeenAt": 1796918208577,
-      "sourceQueries": [
-        "凡人修仙传 二创",
-        "凡人官方二创大会",
-        "凡人修仙传 混剪 手书",
-        "韩立 二创"
-      ],
-      "discoveryModes": [
-        "fresh",
-        "history"
-      ]
-    },
-    {
       "id": "BV1rMWDzpEz5",
       "bvid": "BV1rMWDzpEz5",
       "title": "元瑶劲爆AI动画",
@@ -636,7 +569,7 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 63,
+      "score": 64,
       "lane": "archive",
       "firstSeenAt": 1793613221173,
       "lastSeenAt": 1793613221173,
@@ -644,6 +577,41 @@
         "凡人修仙传 MMD 同人动画"
       ],
       "discoveryModes": [
+        "history"
+      ]
+    },
+    {
+      "id": "BV1omgx6aEvq",
+      "bvid": "BV1omgx6aEvq",
+      "title": "用仙剑一的方式打开：一曲逍遥叹，半部凡人书【凡人官方二创大会】",
+      "description": "用仙剑一的方式，打开韩立的一生。\n一曲《逍遥叹》，半部《凡人》书。\n这首歌响起的时候，你心里想起了谁？",
+      "cover": "https://i1.hdslb.com/bfs/archive/137479d659ef2cfbcebc61e0355eaf4406068f97.jpg",
+      "url": "http://www.bilibili.com/video/av116969844049975",
+      "upId": "213938643",
+      "upName": "陌筱晨丶",
+      "play": 4979,
+      "pubTime": 1784818254000,
+      "duration": "1:58",
+      "category": "混剪手书",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "用仙剑一歌曲改编凡人修仙传韩立一生的混剪作品，参与官方二创大会",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": "凡人官方二创大会",
+      "creatorPotential": "recommend",
+      "score": 64,
+      "lane": "archive",
+      "firstSeenAt": 1784868982615,
+      "lastSeenAt": 1797008742990,
+      "sourceQueries": [
+        "凡人修仙传 二创",
+        "凡人官方二创大会",
+        "凡人修仙传 混剪 手书",
+        "韩立 二创"
+      ],
+      "discoveryModes": [
+        "fresh",
         "history"
       ]
     },
