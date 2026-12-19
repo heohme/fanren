@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797663279369,
+  "generatedAt": 1797696090725,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
@@ -42,9 +42,9 @@
       "BV1G2CrBLEo9",
       "BV1omgx6aEvq",
       "BV1rMWDzpEz5",
+      "BV19w4m1X7xU",
       "BV14KS3YGEk9",
       "BV16nABzPEmQ",
-      "BV19w4m1X7xU",
       "BV1MsarzFEoz",
       "BV1PLSwYLEqX",
       "BV1QGebziE1r",
@@ -529,7 +529,7 @@
       "url": "http://www.bilibili.com/video/av116969844049975",
       "upId": "213938643",
       "upName": "陌筱晨丶",
-      "play": 4990,
+      "play": 4992,
       "pubTime": 1784818254000,
       "duration": "1:58",
       "category": "混剪手书",
@@ -543,7 +543,7 @@
       "score": 64,
       "lane": "archive",
       "firstSeenAt": 1784868982615,
-      "lastSeenAt": 1797663279369,
+      "lastSeenAt": 1797696090725,
       "sourceQueries": [
         "凡人修仙传 二创",
         "凡人官方二创大会",
@@ -581,6 +581,39 @@
       "lastSeenAt": 1797270974201,
       "sourceQueries": [
         "凡人修仙传 MMD 同人动画"
+      ],
+      "discoveryModes": [
+        "history"
+      ]
+    },
+    {
+      "id": "BV19w4m1X7xU",
+      "bvid": "BV19w4m1X7xU",
+      "title": "韩立单曲《人生如棋，落子无悔》",
+      "description": "原创曲\n祝贺凡人修仙传100集，真的太好看了",
+      "cover": "https://i2.hdslb.com/bfs/archive/e3340ae07da78392e22039da86b0b4ad9ae0a00f.jpg",
+      "url": "http://www.bilibili.com/video/av1104226650",
+      "upId": "59905809",
+      "upName": "哦呼w",
+      "play": 659350,
+      "pubTime": 1714813500000,
+      "duration": "2:50",
+      "category": "音乐配音",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "为凡人修仙传创作的原创歌曲，属于音乐类二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 61,
+      "lane": "archive",
+      "firstSeenAt": 1791798094018,
+      "lastSeenAt": 1796644818333,
+      "sourceQueries": [
+        "凡人修仙传 混剪 手书",
+        "凡人修仙传 配音 翻唱",
+        "凡人修仙传 鬼畜 整活"
       ],
       "discoveryModes": [
         "history"
@@ -645,39 +678,6 @@
       "sourceQueries": [
         "韩立 二创",
         "凡人修仙传 二创"
-      ],
-      "discoveryModes": [
-        "history"
-      ]
-    },
-    {
-      "id": "BV19w4m1X7xU",
-      "bvid": "BV19w4m1X7xU",
-      "title": "韩立单曲《人生如棋，落子无悔》",
-      "description": "原创曲\n祝贺凡人修仙传100集，真的太好看了",
-      "cover": "https://i2.hdslb.com/bfs/archive/e3340ae07da78392e22039da86b0b4ad9ae0a00f.jpg",
-      "url": "http://www.bilibili.com/video/av1104226650",
-      "upId": "59905809",
-      "upName": "哦呼w",
-      "play": 659350,
-      "pubTime": 1714813500000,
-      "duration": "2:50",
-      "category": "音乐配音",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "为凡人修仙传创作的原创歌曲，属于音乐类二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 60,
-      "lane": "archive",
-      "firstSeenAt": 1791798094018,
-      "lastSeenAt": 1796644818333,
-      "sourceQueries": [
-        "凡人修仙传 混剪 手书",
-        "凡人修仙传 配音 翻唱",
-        "凡人修仙传 鬼畜 整活"
       ],
       "discoveryModes": [
         "history"
