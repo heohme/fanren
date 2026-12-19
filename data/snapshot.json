@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797648083131,
+  "generatedAt": 1797657425097,
   "series": {
     "title": "凡人修仙传",
     "seasonId": "28747",
@@ -75,11 +75,11 @@
     "cover": "https://i0.hdslb.com/bfs/bangumi/image/37158f7e4287df58e7315fb6583e77f1baa51d81.jpg",
     "newEp": {
       "desc": "6月13日起 每周六11:00",
-      "id": 3854828,
-      "is_new": 0,
-      "title": "204"
+      "id": 3854829,
+      "is_new": 1,
+      "title": "205"
     },
-    "totalCount": 325,
+    "totalCount": 327,
     "episodes": [
       {
         "ep": 1,
@@ -3682,6 +3682,18 @@
         "playUrl": "https://www.bilibili.com/bangumi/play/ep4292448"
       },
       {
+        "ep": 205,
+        "epRaw": "205",
+        "longTitle": "慕兰之战29",
+        "bvid": "BV1uHCozqE4x",
+        "aid": 117768087209418,
+        "cover": "http://i0.hdslb.com/bfs/archive/682a9a7e553210fd1a10d8e95dab957071960734.jpg",
+        "pubTime": 1797045300000,
+        "duration": 35000,
+        "link": "https://www.bilibili.com/bangumi/play/ep4292449",
+        "playUrl": "https://www.bilibili.com/bangumi/play/ep4292449"
+      },
+      {
         "ep": 181,
         "epRaw": "181",
         "longTitle": "慕兰之战05",
@@ -3973,13 +3985,25 @@
         "ep": 205,
         "epRaw": "205",
         "longTitle": "慕兰之战29",
-        "bvid": "BV1uHCozqE4x",
-        "aid": 117768087209418,
-        "cover": "http://i0.hdslb.com/bfs/archive/48f71930cdaa3b6618a8944052d89dfc4579d92c.jpg",
-        "pubTime": 1797045300000,
-        "duration": 35000,
-        "link": "https://www.bilibili.com/bangumi/play/ep4292449",
-        "playUrl": "https://www.bilibili.com/bangumi/play/ep4292449"
+        "bvid": "BV1GFUizfE5s",
+        "aid": 117808000140199,
+        "cover": "http://i0.hdslb.com/bfs/archive/682a9a7e553210fd1a10d8e95dab957071960734.jpg",
+        "pubTime": 1797649200000,
+        "duration": 1219000,
+        "link": "https://www.bilibili.com/bangumi/play/ep3854829",
+        "playUrl": "https://www.bilibili.com/bangumi/play/ep3854829"
+      },
+      {
+        "ep": 206,
+        "epRaw": "206",
+        "longTitle": "慕兰之战30",
+        "bvid": "BV1aFUizfEWC",
+        "aid": 117808000206751,
+        "cover": "http://i0.hdslb.com/bfs/archive/231c154ea9d0f73393856ddd08bbb155da89d6b5.jpg",
+        "pubTime": 1797650100000,
+        "duration": 51000,
+        "link": "https://www.bilibili.com/bangumi/play/ep4292450",
+        "playUrl": "https://www.bilibili.com/bangumi/play/ep4292450"
       }
     ]
   },
@@ -22485,9 +22509,29 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1796457015361,
-      "lastSuccess": 1796457015361,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1efyczoEyp",
+          "aid": 117771492920027,
+          "title": "凡人修仙传 205 集：擂台之上危局压顶！赌约系天南乾坤，十位元婴能否力克强敌",
+          "description": "预告解析，希望大家喜欢",
+          "cover": "https://i2.hdslb.com/bfs/archive/4890f531a45b75b490cf54673dae82dd3819591d.jpg",
+          "pubTime": 1797050974000,
+          "duration": "36:10",
+          "play": 3924,
+          "videoUrl": "http://www.bilibili.com/video/av117771492920027",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "天南",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1QE1NzeEDt",
           "aid": 117692589673086,
@@ -23486,9 +23530,50 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797068211405,
-      "lastSuccess": 1797068211405,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV13wUiztEjn",
+          "aid": 117808050471139,
+          "title": "凡人修仙传 205 集前瞻：赌战圈套已然合拢！天南元婴被困阵中，慕兰大军顺势伺机来攻",
+          "description": "预告解析，希望大家喜欢！正片将于11点更新，链接已放评论区置顶！",
+          "cover": "https://i0.hdslb.com/bfs/archive/e966274a8b191eccfdfd3a6524ae8699209afa85.jpg",
+          "pubTime": 1797648300000,
+          "duration": "20:20",
+          "play": 3851,
+          "videoUrl": "http://www.bilibili.com/video/av117808050471139",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "天南",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
+        {
+          "bvid": "BV1vfyczoEjJ",
+          "aid": 117771492917720,
+          "title": "凡人修仙传 205 集：十大元婴同台赴擂！天南九位中期加韩立，生死赌战各凭手段",
+          "description": "预告解析，希望大家喜欢",
+          "cover": "https://i0.hdslb.com/bfs/archive/e966274a8b191eccfdfd3a6524ae8699209afa85.jpg",
+          "pubTime": 1797050661000,
+          "duration": "25:5",
+          "play": 8843,
+          "videoUrl": "http://www.bilibili.com/video/av117771492917720",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "天南",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1GeCdzzEkR",
           "aid": 117768607237044,
@@ -25049,9 +25134,29 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797068211405,
-      "lastSuccess": 1797068211405,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1D4yczUEuE",
+          "aid": 117771845240451,
+          "title": "凡人修仙传205集：\t血罗罩现世，十位元婴尽数被困，韩立遭针对性布局，身陷血色囚笼",
+          "description": "-",
+          "cover": "https://i1.hdslb.com/bfs/archive/11278ede53d3dbbf08266d27eaf6b16b4cc1122a.jpg",
+          "pubTime": 1797055978000,
+          "duration": "24:36",
+          "play": 1328,
+          "videoUrl": "http://www.bilibili.com/video/av117771845240451",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1FaCEzjEtD",
           "aid": 117762533951140,
@@ -31039,9 +31144,29 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797068211405,
-      "lastSuccess": 1797068211405,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1y3mDz9Eok",
+          "aid": 117796021274944,
+          "title": "【凡人修仙传205集】慕兰赌战骗局！十名元婴强者身陷血色囚笼，韩立底牌尽出无用",
+          "description": "-",
+          "cover": "https://i0.hdslb.com/bfs/archive/6ab400b672da9230cc52304723437d38f50edd5e.jpg",
+          "pubTime": 1797649200000,
+          "duration": "24:31",
+          "play": 481,
+          "videoUrl": "http://www.bilibili.com/video/av117796021274944",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1hDCEzAEiz",
           "aid": 117762332557647,
@@ -31960,9 +32085,45 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1792211426150,
-      "lastSuccess": 1792211426150,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1EuU5zVELN",
+          "aid": 117810952930256,
+          "title": "【凡人修仙传】凡人205集在线人数我截到的图是20万人+，肯定早就超过这个数了！",
+          "description": "-",
+          "cover": "https://i2.hdslb.com/bfs/archive/a53ff4856fcd3668fead6076eee4d5fc684ac817.jpg",
+          "pubTime": 1797652722000,
+          "duration": "0:30",
+          "play": 1010,
+          "videoUrl": "http://www.bilibili.com/video/av117810952930256",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [],
+          "discoveredBy": "episode-search"
+        },
+        {
+          "bvid": "BV1dBUBz6Ejv",
+          "aid": 117810835489657,
+          "title": "【凡人修仙传】凡人205集银月开场白的台词些许变化！",
+          "description": "-",
+          "cover": "https://i1.hdslb.com/bfs/archive/70330291209f37cfd2e7a86bfdc8c073d44e3e42.jpg",
+          "pubTime": 1797650883000,
+          "duration": "0:30",
+          "play": 993,
+          "videoUrl": "http://www.bilibili.com/video/av117810835489657",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "银月"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1gUJa6bENa",
           "aid": 117454017727298,
@@ -35854,9 +36015,28 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797068211405,
-      "lastSuccess": 1797068211405,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1ZtUizzEdd",
+          "aid": 117807765259849,
+          "title": "《凡人修仙传》205集：韩立赴边界大战，偶遇旧识萧翠儿，慕兰与阴罗宗暗藏杀局",
+          "description": "",
+          "cover": "https://i0.hdslb.com/bfs/archive/a4408c7904951a233c87d3d45520e8c238147cc4.jpg",
+          "pubTime": 1797648300000,
+          "duration": "23:31",
+          "play": 7631,
+          "videoUrl": "http://www.bilibili.com/video/av117807765259849",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1AMkszAEgu",
           "aid": 117728140592170,
@@ -36207,9 +36387,29 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797068211405,
-      "lastSuccess": 1797068211405,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1mYyczyEuL",
+          "aid": 117771778131058,
+          "title": "凡人修仙传205集：赌战竟是陷阱！十名元婴修士被血罗罩困住，韩立大显神威了",
+          "description": "-",
+          "cover": "https://i0.hdslb.com/bfs/archive/3ccb755faa06746d3539771804aa1ebb09179403.jpg",
+          "pubTime": 1797054973000,
+          "duration": "24:32",
+          "play": 1986,
+          "videoUrl": "http://www.bilibili.com/video/av117771778131058",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1kxCEzJE9A",
           "aid": 117762600994316,
@@ -53342,9 +53542,29 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1795852333896,
-      "lastSuccess": 1795852333896,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1t5ywz2Eta",
+          "aid": 117771660696874,
+          "title": "边界之战正式开打！韩立再遇萧翠儿 天南为了赌斗做了哪些准备？双方又准备了什么战场法宝？凡人205集剧情前瞻",
+          "description": "每周更新凡人剧情前瞻\n第三十五期预告后续剧情解说，\n周一到周五不定期跟新凡人人物功法等解读\n求点赞关注，非常感谢观众老爷们了！\n求推流，求求各位道友点赞 视频才能更好的被推荐",
+          "cover": "https://i2.hdslb.com/bfs/archive/9826268b9490c24e0357b8a32989f00379f5abc6.jpg",
+          "pubTime": 1797053285000,
+          "duration": "17:1",
+          "play": 57982,
+          "videoUrl": "http://www.bilibili.com/video/av117771660696874",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "天南"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1j8y8zgEbc",
           "aid": 117652777342210,
@@ -55079,9 +55299,28 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1795245113871,
-      "lastSuccess": 1795245113871,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1YwywzREWJ",
+          "aid": 117771526474730,
+          "title": "【凡人修仙传205集】边界大战终于开打啦！慕兰勾结阴罗宗谋划除掉韩立，偶遇旧识萧翠儿！",
+          "description": "韩立炼好降灵符后乘御风车赶往大营，偶遇旧识萧翠儿，婉拒其劝自己回归黄枫谷的请求，赠她宝物丹药，并许诺危难时出手相助。到营后他领取破禁珠、回煞丸，闭关养神。慕兰勾结阴罗宗谋划，准备用血罗罩困住天南修士，还备好元明灯、铜甲炼尸，伺机除掉韩立。两军对峙，慕兰释放半数俘虏，布设赌战光罩，天南十位元婴修士入阵，慕兰派出的却是阴罗宗血尸。",
+          "cover": "https://i2.hdslb.com/bfs/archive/de6df2440050c2858d4f0e25d5a20cd90ea7362d.jpg",
+          "pubTime": 1797051154000,
+          "duration": "39:8",
+          "play": 50326,
+          "videoUrl": "http://www.bilibili.com/video/av117771526474730",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1bCWC6KEYJ",
           "aid": 117612746968200,
@@ -60579,9 +60818,28 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797068211405,
-      "lastSuccess": 1797068211405,
+      "lastFetched": 1797657369048,
+      "lastSuccess": 1797657369048,
       "videos": [
+        {
+          "bvid": "BV1ycUzzREM3",
+          "aid": 117810650941028,
+          "title": "凡人修仙传：第205集｜暗袭阗天城！天南修士的釜底抽薪之计（原著小说解说）",
+          "description": "-",
+          "cover": "https://i0.hdslb.com/bfs/archive/7462b6bef5d17bce1e07ff8652c8db53520bcef7.jpg",
+          "pubTime": 1797649235000,
+          "duration": "17:43",
+          "play": 3338,
+          "videoUrl": "http://www.bilibili.com/video/av117810650941028",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "天南"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1zmCfz4E5i",
           "aid": 117771123819372,
@@ -61837,9 +62095,26 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1793425502335,
-      "lastSuccess": 1793425502335,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1dSC1zmEzs",
+          "aid": 117779294330791,
+          "title": "【剧透】《凡人修仙传》第205话 | 生死赌战正式开启",
+          "description": "#SpookySeason#DongHua#DonghuaTerbaru#donghua#Rekomendasidonghuaterbaik#rekomendasidonghuaterbaru2026#ARecordofAMortalsJourneytoImmo#动画#凡人修仙传205#凡人修仙传动画剧",
+          "cover": "https://i0.hdslb.com/bfs/archive/446b2e62aa8f0ad66ee02341b71f0a6dcda55107.jpg",
+          "pubTime": 1797169669000,
+          "duration": "15:6",
+          "play": 340,
+          "videoUrl": "http://www.bilibili.com/video/av117779294330791",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1N6HF6aENs",
           "aid": 117510254957869,
@@ -63143,8 +63418,8 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797068211405,
-      "lastSuccess": 1797068211405,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
         {
           "bvid": "BV1F6CozsEBg",
@@ -63163,6 +63438,23 @@
           "characters": [
             "韩立"
           ],
+          "discoveredBy": "episode-search"
+        },
+        {
+          "bvid": "BV1jdkazVEBc",
+          "aid": 117731680584560,
+          "title": "凡人修仙传 205集 慕兰提出分地议和，双方高层对峙，大战一触即发！",
+          "description": "",
+          "cover": "https://i0.hdslb.com/bfs/archive/fb3b954c3f7ddeae24b2cf0cba17c1ea9bbdc31f.jpg",
+          "pubTime": 1796443174000,
+          "duration": "24:40",
+          "play": 581,
+          "videoUrl": "http://www.bilibili.com/video/av117731680584560",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [],
           "discoveredBy": "episode-search"
         },
         {
@@ -63378,9 +63670,43 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797068211405,
-      "lastSuccess": 1797068211405,
+      "lastFetched": 1797657369049,
+      "lastSuccess": 1797657369049,
       "videos": [
+        {
+          "bvid": "BV1LqUizeEYW",
+          "aid": 117807865991584,
+          "title": "《凡人修仙传》205集;御风车奔赴前线，故人相逢感慨万千，生死赌战拉开序幕",
+          "description": "",
+          "cover": "https://i1.hdslb.com/bfs/archive/b0ff61f22240e5539b28286b69a6f8d0ae9637b1.jpg",
+          "pubTime": 1797647400000,
+          "duration": "23:31",
+          "play": 730,
+          "videoUrl": "http://www.bilibili.com/video/av117807865991584",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [],
+          "discoveredBy": "episode-search"
+        },
+        {
+          "bvid": "BV1RcywzxE8Y",
+          "aid": 117771543322565,
+          "title": "《凡人修仙传》205集：边界大战正式开打！",
+          "description": "",
+          "cover": "https://i0.hdslb.com/bfs/archive/49db5f8a218773506cb1ef08ca6306af6ef42522.jpg",
+          "pubTime": 1797052040000,
+          "duration": "23:40",
+          "play": 2655,
+          "videoUrl": "http://www.bilibili.com/video/av117771543322565",
+          "matched": true,
+          "ep": 205,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1hXkWzVEvh",
           "aid": 117728107109945,
@@ -64602,9 +64928,26 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797631297699,
-      "lastSuccess": 1797631297699,
+      "lastFetched": 1797657388932,
+      "lastSuccess": 1797657388932,
       "videos": [
+        {
+          "bvid": "BV17QUvzNE4D",
+          "aid": 117808436352954,
+          "title": "第6集 凡人修仙传｜仙界篇｜曲中人工作室",
+          "description": "听书：曲中人有故事、曲中人工作室",
+          "cover": "https://i0.hdslb.com/bfs/archive/93853009bb2b96e71a2718d8433672a81a3e8576.jpg",
+          "pubTime": 1797614279000,
+          "duration": "0:31",
+          "play": 28,
+          "videoUrl": "http://www.bilibili.com/video/av117808436352954",
+          "matched": true,
+          "ep": 6,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1HzUYzvELg",
           "aid": 117807664600847,
