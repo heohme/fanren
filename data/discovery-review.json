@@ -1,6 +1,6 @@
 {
-  "generatedAt": 1797839427077,
-  "mode": "fresh",
+  "generatedAt": 1797845629544,
+  "mode": "history",
   "taxonomyVersion": 2,
   "policyVersion": 1,
   "summary": {
@@ -21,23 +21,23 @@
       "BV12eE16HEAa",
       "BV1M3TM6WEP6",
       "BV1fyjH6zEdR",
-      "BV19b7p6YESX",
       "BV1XMG36SEqX",
+      "BV19b7p6YESX",
       "BV1gGinBaE1z",
       "BV1fJr3BYExB",
-      "BV1V9AUzHEzJ",
       "BV1gjEr6EErF",
       "BV1G2CrBLEo9",
       "BV1omgx6aEvq",
       "BV1rMWDzpEz5",
-      "BV19w4m1X7xU",
       "BV14KS3YGEk9",
       "BV16nABzPEmQ",
+      "BV19w4m1X7xU",
       "BV1MsarzFEoz",
       "BV1PLSwYLEqX",
       "BV1QGebziE1r",
       "BV1684y1k7TA",
-      "BV1bMJCzvEBm"
+      "BV1bMJCzvEBm",
+      "BV1V9AUzHEzJ"
     ]
   },
   "items": [
@@ -61,7 +61,7 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 69,
+      "score": 68,
       "lane": null,
       "firstSeenAt": 1793613221173,
       "lastSeenAt": 1794823615019,
@@ -80,48 +80,6 @@
         "favorite": 3280,
         "reply": 1185,
         "danmaku": 281
-      }
-    },
-    {
-      "id": "BV1vaMv62EU6",
-      "bvid": "BV1vaMv62EU6",
-      "title": "韩立的幸福生活11",
-      "description": "-",
-      "cover": "https://i0.hdslb.com/bfs/archive/f074a0ee5b536f86bd3913b28fc8dbac8eb502dc.jpg",
-      "url": "http://www.bilibili.com/video/av116881327397014",
-      "upId": "57971899",
-      "upName": "画i想",
-      "play": 16252,
-      "pubTime": 1783467723000,
-      "duration": "0:11",
-      "category": "趣味整活",
-      "confidence": 0.75,
-      "classificationSource": "model",
-      "classificationReason": "创作韩立的趣味日常小剧情，属于二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 68,
-      "lane": null,
-      "firstSeenAt": 1785132335284,
-      "lastSeenAt": 1797270974201,
-      "sourceQueries": [
-        "韩立 二创",
-        "南宫婉 二创"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 16252,
-        "like": 815,
-        "coin": 23,
-        "favorite": 520,
-        "reply": 26,
-        "danmaku": 2
       }
     },
     {
@@ -174,7 +132,7 @@
       "url": "http://www.bilibili.com/video/av116147324391942",
       "upId": "4078757",
       "upName": "ayanarei",
-      "play": 98766,
+      "play": 98870,
       "pubTime": 1772267543000,
       "duration": "1:13",
       "category": "剧情二创",
@@ -185,10 +143,10 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 65,
+      "score": 64,
       "lane": null,
       "firstSeenAt": 1793613221173,
-      "lastSeenAt": 1797270974201,
+      "lastSeenAt": 1797845629544,
       "sourceQueries": [
         "韩立 二创",
         "凡人修仙传 二创"
@@ -199,10 +157,10 @@
       "riskFlags": [],
       "policyReason": "内容可收录，但需人工复核分类或风险",
       "stats": {
-        "play": 98766,
-        "like": 5081,
+        "play": 98870,
+        "like": 5083,
         "coin": 266,
-        "favorite": 2388,
+        "favorite": 2387,
         "reply": 196,
         "danmaku": 61
       }
@@ -291,48 +249,6 @@
       }
     },
     {
-      "id": "BV1R6YuzQE6U",
-      "bvid": "BV1R6YuzQE6U",
-      "title": "贪图享乐韩长老",
-      "description": "韩立结婴后享受起来了，纯属虚构 仅供娱乐",
-      "cover": "https://i0.hdslb.com/bfs/archive/a7c903db78428a76ba8641595537721e016c6b7c.jpg",
-      "url": "http://www.bilibili.com/video/av115159464938114",
-      "upId": "3546392347806403",
-      "upName": "鬼马小柒",
-      "play": 86793,
-      "pubTime": 1757194146000,
-      "duration": "2:31",
-      "category": "剧情二创",
-      "confidence": 0.7,
-      "classificationSource": "model",
-      "classificationReason": "基于韩立的剧情进行虚构的趣味二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 61,
-      "lane": null,
-      "firstSeenAt": 1792396995927,
-      "lastSeenAt": 1795432186527,
-      "sourceQueries": [
-        "韩立 二创",
-        "凡人修仙传 二创"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 86793,
-        "like": 2656,
-        "coin": 159,
-        "favorite": 635,
-        "reply": 138,
-        "danmaku": 228
-      }
-    },
-    {
       "id": "BV1SeZ2BZER5",
       "bvid": "BV1SeZ2BZER5",
       "title": "Seedance2.0 韩立携修仙女团新春拜年",
@@ -381,6 +297,48 @@
       }
     },
     {
+      "id": "BV1vaMv62EU6",
+      "bvid": "BV1vaMv62EU6",
+      "title": "韩立的幸福生活11",
+      "description": "-",
+      "cover": "https://i0.hdslb.com/bfs/archive/f074a0ee5b536f86bd3913b28fc8dbac8eb502dc.jpg",
+      "url": "http://www.bilibili.com/video/av116881327397014",
+      "upId": "57971899",
+      "upName": "画i想",
+      "play": 16342,
+      "pubTime": 1783467723000,
+      "duration": "0:11",
+      "category": "趣味整活",
+      "confidence": 0.75,
+      "classificationSource": "model",
+      "classificationReason": "创作韩立的趣味日常小剧情，属于二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 61,
+      "lane": null,
+      "firstSeenAt": 1785132335284,
+      "lastSeenAt": 1797845629544,
+      "sourceQueries": [
+        "韩立 二创",
+        "南宫婉 二创"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 16342,
+        "like": 815,
+        "coin": 23,
+        "favorite": 518,
+        "reply": 26,
+        "danmaku": 2
+      }
+    },
+    {
       "id": "BV1HX3b6SEL3",
       "bvid": "BV1HX3b6SEL3",
       "title": "【凡人二创】落难的韩老魔，个人瞎编的剧情与原作无关",
@@ -422,6 +380,48 @@
       }
     },
     {
+      "id": "BV1R6YuzQE6U",
+      "bvid": "BV1R6YuzQE6U",
+      "title": "贪图享乐韩长老",
+      "description": "韩立结婴后享受起来了，纯属虚构 仅供娱乐",
+      "cover": "https://i0.hdslb.com/bfs/archive/a7c903db78428a76ba8641595537721e016c6b7c.jpg",
+      "url": "http://www.bilibili.com/video/av115159464938114",
+      "upId": "3546392347806403",
+      "upName": "鬼马小柒",
+      "play": 86793,
+      "pubTime": 1757194146000,
+      "duration": "2:31",
+      "category": "剧情二创",
+      "confidence": 0.7,
+      "classificationSource": "model",
+      "classificationReason": "基于韩立的剧情进行虚构的趣味二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "one_off",
+      "score": 60,
+      "lane": null,
+      "firstSeenAt": 1792396995927,
+      "lastSeenAt": 1795432186527,
+      "sourceQueries": [
+        "韩立 二创",
+        "凡人修仙传 二创"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 86793,
+        "like": 2656,
+        "coin": 159,
+        "favorite": 635,
+        "reply": 138,
+        "danmaku": 228
+      }
+    },
+    {
       "id": "BV1gGa5zWEUf",
       "bvid": "BV1gGa5zWEUf",
       "title": "凡人修仙传-煞气反噬（1-3） | 韩立归来，元婴中期，震撼天南",
@@ -441,7 +441,7 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 60,
+      "score": 59,
       "lane": null,
       "firstSeenAt": 1784526884576,
       "lastSeenAt": 1797270974201,
@@ -486,7 +486,7 @@
       "originality": "light_edit",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 59,
+      "score": 58,
       "lane": null,
       "firstSeenAt": 1785132335284,
       "lastSeenAt": 1796644818333,
@@ -530,7 +530,7 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 58,
+      "score": 57,
       "lane": null,
       "firstSeenAt": 1791192844647,
       "lastSeenAt": 1796644818333,
@@ -549,49 +549,6 @@
         "favorite": 771,
         "reply": 294,
         "danmaku": 340
-      }
-    },
-    {
-      "id": "BV1jhBTYJE5x",
-      "bvid": "BV1jhBTYJE5x",
-      "title": "凡人修仙传《念诗之王》",
-      "description": "剪辑素材∶国产动画《凡人修仙传》系列\n剪辑bgm∶《念诗之王》\n\n感谢万维猫动画与粉丝朋友们的支持！\n如果还算喜欢的话求个关注、三连，谢谢大家了～",
-      "cover": "https://i0.hdslb.com/bfs/archive/30bffdaeb51c1cc5576c22278419194367fd977e.jpg",
-      "url": "http://www.bilibili.com/video/av113645891617318",
-      "upId": "299053993",
-      "upName": "凌霄云雨的奇妙剪辑",
-      "play": 59775,
-      "pubTime": 1734099036000,
-      "duration": "2:22",
-      "category": "趣味整活",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "将凡人修仙传内容与《念诗之王》结合的整活二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "recommend",
-      "score": 57,
-      "lane": null,
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 鬼畜 整活",
-        "凡人修仙传 配音 翻唱"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 59775,
-        "like": 0,
-        "coin": 0,
-        "favorite": 774,
-        "reply": 0,
-        "danmaku": 271
       }
     },
     {
@@ -634,48 +591,6 @@
         "favorite": 822,
         "reply": 0,
         "danmaku": 80
-      }
-    },
-    {
-      "id": "BV1K4zaBYEKo",
-      "bvid": "BV1K4zaBYEKo",
-      "title": "《不凡》自制MV，凡人修仙传主题曲，20小时爆肝剪辑=。=",
-      "description": "因为片头曲都是一分钟的剪辑版本，所以自制一个完整版的。韩立一路以来的辛酸苦楚与奇遇经历都在其中，希望这首歌的歌词能印到每一位观众的心中，也希望各位道友能像作品中自己喜欢的每一个人物一样，平凡成就不凡。",
-      "cover": "https://i1.hdslb.com/bfs/archive/93b7de0e913ded2f82df029f8dec8858cf46ad66.jpg",
-      "url": "http://www.bilibili.com/video/av115958932965296",
-      "upId": "97676548",
-      "upName": "小猫快喝水",
-      "play": 7542,
-      "pubTime": 1769393734000,
-      "duration": "3:31",
-      "category": "音乐配音",
-      "confidence": 0.8,
-      "classificationSource": "model",
-      "classificationReason": "自制凡人修仙传主题曲MV，属于音乐类二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 57,
-      "lane": null,
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1796040730666,
-      "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 混剪 手书"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 7542,
-        "like": 0,
-        "coin": 0,
-        "favorite": 153,
-        "reply": 0,
-        "danmaku": 1
       }
     },
     {
@@ -763,46 +678,88 @@
       }
     },
     {
-      "id": "BV1qdYbzVEEN",
-      "bvid": "BV1qdYbzVEEN",
-      "title": "凡人修仙传：韩立140件法宝/法器   23分钟完整版（十七）",
-      "description": "凡人修仙传：韩立140件法宝/法器  23分钟完整版（十七）",
-      "cover": "https://i0.hdslb.com/bfs/archive/3c2da54bd7fcccac6d5d2104a285a129f127df3f.jpg",
-      "url": "http://www.bilibili.com/video/av115052342416842",
-      "upId": "525593394",
-      "upName": "V暂停键V",
-      "play": 9903,
-      "pubTime": 1755559762000,
-      "duration": "23:17",
-      "category": "人物志",
-      "confidence": 0.85,
+      "id": "BV1jhBTYJE5x",
+      "bvid": "BV1jhBTYJE5x",
+      "title": "凡人修仙传《念诗之王》",
+      "description": "剪辑素材∶国产动画《凡人修仙传》系列\n剪辑bgm∶《念诗之王》\n\n感谢万维猫动画与粉丝朋友们的支持！\n如果还算喜欢的话求个关注、三连，谢谢大家了～",
+      "cover": "https://i0.hdslb.com/bfs/archive/30bffdaeb51c1cc5576c22278419194367fd977e.jpg",
+      "url": "http://www.bilibili.com/video/av113645891617318",
+      "upId": "299053993",
+      "upName": "凌霄云雨的奇妙剪辑",
+      "play": 59775,
+      "pubTime": 1734099036000,
+      "duration": "2:22",
+      "category": "趣味整活",
+      "confidence": 0.9,
       "classificationSource": "model",
-      "classificationReason": "该内容为凡人修仙传法宝设定专题整理",
-      "contentNature": "character_or_lore",
+      "classificationReason": "将凡人修仙传内容与《念诗之王》结合的整活二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "recommend",
+      "score": 56,
+      "lane": null,
+      "firstSeenAt": 1784281357983,
+      "lastSeenAt": 1794823615019,
+      "sourceQueries": [
+        "legacy-published",
+        "凡人修仙传 鬼畜 整活",
+        "凡人修仙传 配音 翻唱"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 59775,
+        "like": 0,
+        "coin": 0,
+        "favorite": 774,
+        "reply": 0,
+        "danmaku": 271
+      }
+    },
+    {
+      "id": "BV1K4zaBYEKo",
+      "bvid": "BV1K4zaBYEKo",
+      "title": "《不凡》自制MV，凡人修仙传主题曲，20小时爆肝剪辑=。=",
+      "description": "因为片头曲都是一分钟的剪辑版本，所以自制一个完整版的。韩立一路以来的辛酸苦楚与奇遇经历都在其中，希望这首歌的歌词能印到每一位观众的心中，也希望各位道友能像作品中自己喜欢的每一个人物一样，平凡成就不凡。",
+      "cover": "https://i1.hdslb.com/bfs/archive/93b7de0e913ded2f82df029f8dec8858cf46ad66.jpg",
+      "url": "http://www.bilibili.com/video/av115958932965296",
+      "upId": "97676548",
+      "upName": "小猫快喝水",
+      "play": 7542,
+      "pubTime": 1769393734000,
+      "duration": "3:31",
+      "category": "音乐配音",
+      "confidence": 0.8,
+      "classificationSource": "model",
+      "classificationReason": "自制凡人修仙传主题曲MV，属于音乐类二次创作",
+      "contentNature": "secondary_creation",
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
       "score": 56,
       "lane": null,
-      "firstSeenAt": 1784526884576,
-      "lastSeenAt": 1796644818333,
+      "firstSeenAt": 1784281357983,
+      "lastSeenAt": 1796040730666,
       "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物",
-        "凡人修仙传 人物志 设定"
+        "legacy-published",
+        "凡人修仙传 混剪 手书"
       ],
       "discoveryModes": [
-        "history",
-        "fresh"
+        "history"
       ],
       "riskFlags": [],
       "policyReason": "内容可收录，但需人工复核分类或风险",
       "stats": {
-        "play": 9903,
-        "like": 145,
-        "coin": 21,
-        "favorite": 167,
-        "reply": 8,
-        "danmaku": 4
+        "play": 7542,
+        "like": 0,
+        "coin": 0,
+        "favorite": 153,
+        "reply": 0,
+        "danmaku": 1
       }
     },
     {
@@ -848,21 +805,21 @@
       }
     },
     {
-      "id": "BV1ra411e7G5",
-      "bvid": "BV1ra411e7G5",
-      "title": "【炼器师】和【法器、法宝】基础讲解《凡人修仙传》",
-      "description": "恳求道友们点个赞吧！最近太难了，救救孩子。",
-      "cover": "https://i0.hdslb.com/bfs/archive/6de685b7d3b9302fad529bbee51820b0bbea727a.jpg",
-      "url": "http://www.bilibili.com/video/av213127589",
-      "upId": "111775482",
-      "upName": "炼气老K",
-      "play": 29370,
-      "pubTime": 1649937847000,
-      "duration": "7:58",
+      "id": "BV1qdYbzVEEN",
+      "bvid": "BV1qdYbzVEEN",
+      "title": "凡人修仙传：韩立140件法宝/法器   23分钟完整版（十七）",
+      "description": "凡人修仙传：韩立140件法宝/法器  23分钟完整版（十七）",
+      "cover": "https://i0.hdslb.com/bfs/archive/3c2da54bd7fcccac6d5d2104a285a129f127df3f.jpg",
+      "url": "http://www.bilibili.com/video/av115052342416842",
+      "upId": "525593394",
+      "upName": "V暂停键V",
+      "play": 9903,
+      "pubTime": 1755559762000,
+      "duration": "23:17",
       "category": "人物志",
       "confidence": 0.85,
       "classificationSource": "model",
-      "classificationReason": "围绕凡人修仙传的法器法宝进行专题讲解的内容",
+      "classificationReason": "该内容为凡人修仙传法宝设定专题整理",
       "contentNature": "character_or_lore",
       "originality": "deep_adaptation",
       "eventTag": null,
@@ -870,23 +827,24 @@
       "score": 55,
       "lane": null,
       "firstSeenAt": 1784526884576,
-      "lastSeenAt": 1796644818333,
+      "lastSeenAt": 1797845629544,
       "sourceQueries": [
-        "凡人修仙传 人物志 设定",
-        "凡人修仙传 法宝 功法 人物"
+        "凡人修仙传 法宝 功法 人物",
+        "凡人修仙传 人物志 设定"
       ],
       "discoveryModes": [
-        "history"
+        "history",
+        "fresh"
       ],
       "riskFlags": [],
       "policyReason": "内容可收录，但需人工复核分类或风险",
       "stats": {
-        "play": 29370,
-        "like": 1718,
-        "coin": 408,
-        "favorite": 362,
-        "reply": 142,
-        "danmaku": 135
+        "play": 9903,
+        "like": 145,
+        "coin": 21,
+        "favorite": 167,
+        "reply": 8,
+        "danmaku": 4
       }
     },
     {
@@ -933,53 +891,45 @@
       }
     },
     {
-      "id": "BV13uX2BEESW",
-      "bvid": "BV13uX2BEESW",
-      "title": "凡人修仙传女角色泳装走秀：你最喜欢哪一个",
-      "description": "-",
-      "cover": "https://i2.hdslb.com/bfs/archive/11ca4a639aa4010bbbee89e6d6c122c012c58699.jpg",
-      "url": "http://www.bilibili.com/video/av116309409007256",
-      "upId": "3706933951334914",
-      "upName": "自由职业者刘郎",
-      "play": 91327,
-      "pubTime": 1774740902000,
-      "duration": "2:33",
-      "category": "趣味整活",
-      "confidence": 0.7,
+      "id": "BV1ra411e7G5",
+      "bvid": "BV1ra411e7G5",
+      "title": "【炼器师】和【法器、法宝】基础讲解《凡人修仙传》",
+      "description": "恳求道友们点个赞吧！最近太难了，救救孩子。",
+      "cover": "https://i0.hdslb.com/bfs/archive/6de685b7d3b9302fad529bbee51820b0bbea727a.jpg",
+      "url": "http://www.bilibili.com/video/av213127589",
+      "upId": "111775482",
+      "upName": "炼气老K",
+      "play": 29424,
+      "pubTime": 1649937847000,
+      "duration": "7:58",
+      "category": "人物志",
+      "confidence": 0.85,
       "classificationSource": "model",
-      "classificationReason": "将动画女角色与泳装元素结合的趣味二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "light_edit",
+      "classificationReason": "围绕凡人修仙传的法器法宝进行专题讲解的内容",
+      "contentNature": "character_or_lore",
+      "originality": "deep_adaptation",
       "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 53,
+      "creatorPotential": "observe",
+      "score": 54,
       "lane": null,
-      "firstSeenAt": 1788166338588,
-      "lastSeenAt": 1797270974201,
+      "firstSeenAt": 1784526884576,
+      "lastSeenAt": 1797845629544,
       "sourceQueries": [
         "凡人修仙传 人物志 设定",
-        "凡人修仙传 鬼畜 整活",
-        "南宫婉 二创",
-        "凡人修仙传 同人",
-        "凡人修仙传 法宝 功法 人物",
-        "凡人修仙传 混剪 手书",
-        "凡人修仙传 MMD 同人动画",
-        "韩立 二创"
+        "凡人修仙传 法宝 功法 人物"
       ],
       "discoveryModes": [
         "history"
       ],
-      "riskFlags": [
-        "uncertain"
-      ],
-      "policyReason": "疑似轻度剪辑，需人工确认原创性",
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
       "stats": {
-        "play": 91327,
-        "like": 1526,
-        "coin": 219,
-        "favorite": 2310,
-        "reply": 86,
-        "danmaku": 121
+        "play": 29424,
+        "like": 1719,
+        "coin": 408,
+        "favorite": 365,
+        "reply": 142,
+        "danmaku": 137
       }
     },
     {
@@ -1021,47 +971,6 @@
         "favorite": 358,
         "reply": 82,
         "danmaku": 81
-      }
-    },
-    {
-      "id": "BV1cMC9BfENR",
-      "bvid": "BV1cMC9BfENR",
-      "title": "【凡人修仙传】【韩立个人向】“再切掉一点良心，换一点野心。”",
-      "description": "BGM：《野心》—薛之谦。\n歌词排版@三更步谣",
-      "cover": "https://i1.hdslb.com/bfs/archive/1ffd4d4f57fa2a103a32ffb869d797c6c3948121.jpg",
-      "url": "http://www.bilibili.com/video/av115558930450360",
-      "upId": "1449429926",
-      "upName": "嘉禾318",
-      "play": 26623,
-      "pubTime": 1763289593000,
-      "duration": "3:40",
-      "category": "混剪手书",
-      "confidence": 0.8,
-      "classificationSource": "model",
-      "classificationReason": "该内容为凡人修仙传韩立个人向混剪二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "light_edit",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 53,
-      "lane": null,
-      "firstSeenAt": 1794219216132,
-      "lastSeenAt": 1796040730666,
-      "sourceQueries": [
-        "凡人修仙传 混剪 手书"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "疑似轻度剪辑，需人工确认原创性",
-      "stats": {
-        "play": 26623,
-        "like": 1905,
-        "coin": 947,
-        "favorite": 905,
-        "reply": 95,
-        "danmaku": 36
       }
     },
     {
@@ -1188,6 +1097,56 @@
       }
     },
     {
+      "id": "BV13uX2BEESW",
+      "bvid": "BV13uX2BEESW",
+      "title": "凡人修仙传女角色泳装走秀：你最喜欢哪一个",
+      "description": "-",
+      "cover": "https://i2.hdslb.com/bfs/archive/11ca4a639aa4010bbbee89e6d6c122c012c58699.jpg",
+      "url": "http://www.bilibili.com/video/av116309409007256",
+      "upId": "3706933951334914",
+      "upName": "自由职业者刘郎",
+      "play": 91327,
+      "pubTime": 1774740902000,
+      "duration": "2:33",
+      "category": "趣味整活",
+      "confidence": 0.7,
+      "classificationSource": "model",
+      "classificationReason": "将动画女角色与泳装元素结合的趣味二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "light_edit",
+      "eventTag": null,
+      "creatorPotential": "one_off",
+      "score": 52,
+      "lane": null,
+      "firstSeenAt": 1788166338588,
+      "lastSeenAt": 1797270974201,
+      "sourceQueries": [
+        "凡人修仙传 人物志 设定",
+        "凡人修仙传 鬼畜 整活",
+        "南宫婉 二创",
+        "凡人修仙传 同人",
+        "凡人修仙传 法宝 功法 人物",
+        "凡人修仙传 混剪 手书",
+        "凡人修仙传 MMD 同人动画",
+        "韩立 二创"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [
+        "uncertain"
+      ],
+      "policyReason": "疑似轻度剪辑，需人工确认原创性",
+      "stats": {
+        "play": 91327,
+        "like": 1526,
+        "coin": 219,
+        "favorite": 2310,
+        "reply": 86,
+        "danmaku": 121
+      }
+    },
+    {
       "id": "BV1Z1dSYDE6v",
       "bvid": "BV1Z1dSYDE6v",
       "title": "你蹙眉的样子仿佛怀着忧愁，惹人怜惜又引人遐想【韩立个人】",
@@ -1270,6 +1229,47 @@
       }
     },
     {
+      "id": "BV1cMC9BfENR",
+      "bvid": "BV1cMC9BfENR",
+      "title": "【凡人修仙传】【韩立个人向】“再切掉一点良心，换一点野心。”",
+      "description": "BGM：《野心》—薛之谦。\n歌词排版@三更步谣",
+      "cover": "https://i1.hdslb.com/bfs/archive/1ffd4d4f57fa2a103a32ffb869d797c6c3948121.jpg",
+      "url": "http://www.bilibili.com/video/av115558930450360",
+      "upId": "1449429926",
+      "upName": "嘉禾318",
+      "play": 26623,
+      "pubTime": 1763289593000,
+      "duration": "3:40",
+      "category": "混剪手书",
+      "confidence": 0.8,
+      "classificationSource": "model",
+      "classificationReason": "该内容为凡人修仙传韩立个人向混剪二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "light_edit",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 52,
+      "lane": null,
+      "firstSeenAt": 1794219216132,
+      "lastSeenAt": 1796040730666,
+      "sourceQueries": [
+        "凡人修仙传 混剪 手书"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "疑似轻度剪辑，需人工确认原创性",
+      "stats": {
+        "play": 26623,
+        "like": 1905,
+        "coin": 947,
+        "favorite": 905,
+        "reply": 95,
+        "danmaku": 36
+      }
+    },
+    {
       "id": "BV1qGELzNETu",
       "bvid": "BV1qGELzNETu",
       "title": "小作坊出品:  韩哥哥，你是第一次嘛？",
@@ -1278,7 +1278,7 @@
       "url": "http://www.bilibili.com/video/av114492654492876",
       "upId": "1472224688",
       "upName": "萱美琳",
-      "play": 32320,
+      "play": 32376,
       "pubTime": 1747045817000,
       "duration": "2:12",
       "category": "同人创作",
@@ -1289,10 +1289,10 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "one_off",
-      "score": 52,
+      "score": 51,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1797270974201,
+      "lastSeenAt": 1797845629544,
       "sourceQueries": [
         "legacy-published",
         "凡人修仙传 小剧场",
@@ -1309,53 +1309,12 @@
       "riskFlags": [],
       "policyReason": "内容可收录，但需人工复核分类或风险",
       "stats": {
-        "play": 32320,
-        "like": 665,
+        "play": 32376,
+        "like": 666,
         "coin": 90,
         "favorite": 228,
         "reply": 56,
         "danmaku": 76
-      }
-    },
-    {
-      "id": "BV1ocs4esEPE",
-      "bvid": "BV1ocs4esEPE",
-      "title": "【凡人修仙传】凡人功法篇之《长春功》：韩立踏入仙途的启蒙功法",
-      "description": "",
-      "cover": "https://i2.hdslb.com/bfs/archive/8323db9f17c7ce3c6e573fe0505bc25c20cf2066.jpg",
-      "url": "http://www.bilibili.com/video/av113033053668765",
-      "upId": "490056685",
-      "upName": "夜半流火",
-      "play": 21153,
-      "pubTime": 1724747695000,
-      "duration": "1:27",
-      "category": "人物志",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "围绕凡人修仙传中韩立的启蒙功法《长春功》展开的专题内容",
-      "contentNature": "character_or_lore",
-      "originality": "original",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 51,
-      "lane": null,
-      "firstSeenAt": 1790585738979,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "人物/设定内容不足 3 分钟，需确认不是竖屏剪辑",
-      "stats": {
-        "play": 21153,
-        "like": 0,
-        "coin": 0,
-        "favorite": 68,
-        "reply": 0,
-        "danmaku": 3
       }
     },
     {
@@ -1441,44 +1400,44 @@
       }
     },
     {
-      "id": "BV16m4y1M7Gz",
-      "bvid": "BV16m4y1M7Gz",
-      "title": "【翻唱】凡人（《凡人修仙传》片尾曲）（原唱：段奥娟）",
-      "description": "感谢收听~！\n希望凡人后续赶紧的！\n音频下载：网☁️\\⚽音搜索→虫某人\n==================\n凡人（凡人修仙传）\n作词 : 代岳东/王裕仁/忘语\n作曲 : 代岳东\n编曲 : 岑思源\n原唱 : 段奥娟\n==================\n翻唱 : 虫某人\n混音 : 繁华大道\n视频剪辑 : 虫某人\n视频素材 : 凡人修仙传73、74、75、76集",
-      "cover": "https://i1.hdslb.com/bfs/archive/fb30f155c3b90fc8838189480f8b820d9bb71dd2.jpg",
-      "url": "http://www.bilibili.com/video/av702585857",
-      "upId": "3299815",
-      "upName": "虫娘娘",
-      "play": 54416,
-      "pubTime": 1692524633000,
-      "duration": "4:16",
-      "category": "音乐配音",
-      "confidence": 0.9,
+      "id": "BV1ocs4esEPE",
+      "bvid": "BV1ocs4esEPE",
+      "title": "【凡人修仙传】凡人功法篇之《长春功》：韩立踏入仙途的启蒙功法",
+      "description": "",
+      "cover": "https://i2.hdslb.com/bfs/archive/8323db9f17c7ce3c6e573fe0505bc25c20cf2066.jpg",
+      "url": "http://www.bilibili.com/video/av113033053668765",
+      "upId": "490056685",
+      "upName": "夜半流火",
+      "play": 21153,
+      "pubTime": 1724747695000,
+      "duration": "1:27",
+      "category": "人物志",
+      "confidence": 0.85,
       "classificationSource": "model",
-      "classificationReason": "翻唱《凡人修仙传》片尾曲，属于二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
+      "classificationReason": "围绕凡人修仙传中韩立的启蒙功法《长春功》展开的专题内容",
+      "contentNature": "character_or_lore",
+      "originality": "original",
       "eventTag": null,
       "creatorPotential": "observe",
       "score": 50,
       "lane": null,
-      "firstSeenAt": 1784526884576,
-      "lastSeenAt": 1796644818333,
+      "firstSeenAt": 1790585738979,
+      "lastSeenAt": 1794823615019,
       "sourceQueries": [
-        "凡人修仙传 配音 翻唱"
+        "凡人修仙传 法宝 功法 人物"
       ],
       "discoveryModes": [
         "history"
       ],
       "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "policyReason": "人物/设定内容不足 3 分钟，需确认不是竖屏剪辑",
       "stats": {
-        "play": 54416,
-        "like": 1146,
-        "coin": 462,
-        "favorite": 246,
-        "reply": 188,
-        "danmaku": 32
+        "play": 21153,
+        "like": 0,
+        "coin": 0,
+        "favorite": 68,
+        "reply": 0,
+        "danmaku": 3
       }
     },
     {
@@ -1564,6 +1523,47 @@
       }
     },
     {
+      "id": "BV16m4y1M7Gz",
+      "bvid": "BV16m4y1M7Gz",
+      "title": "【翻唱】凡人（《凡人修仙传》片尾曲）（原唱：段奥娟）",
+      "description": "感谢收听~！\n希望凡人后续赶紧的！\n音频下载：网☁️\\⚽音搜索→虫某人\n==================\n凡人（凡人修仙传）\n作词 : 代岳东/王裕仁/忘语\n作曲 : 代岳东\n编曲 : 岑思源\n原唱 : 段奥娟\n==================\n翻唱 : 虫某人\n混音 : 繁华大道\n视频剪辑 : 虫某人\n视频素材 : 凡人修仙传73、74、75、76集",
+      "cover": "https://i1.hdslb.com/bfs/archive/fb30f155c3b90fc8838189480f8b820d9bb71dd2.jpg",
+      "url": "http://www.bilibili.com/video/av702585857",
+      "upId": "3299815",
+      "upName": "虫娘娘",
+      "play": 54416,
+      "pubTime": 1692524633000,
+      "duration": "4:16",
+      "category": "音乐配音",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "翻唱《凡人修仙传》片尾曲，属于二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 49,
+      "lane": null,
+      "firstSeenAt": 1784526884576,
+      "lastSeenAt": 1796644818333,
+      "sourceQueries": [
+        "凡人修仙传 配音 翻唱"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 54416,
+        "like": 1146,
+        "coin": 462,
+        "favorite": 246,
+        "reply": 188,
+        "danmaku": 32
+      }
+    },
+    {
       "id": "BV1pEkJBcExU",
       "bvid": "BV1pEkJBcExU",
       "title": "宋玉-凡人修仙传-素与荤",
@@ -1583,7 +1583,7 @@
       "originality": "light_edit",
       "eventTag": null,
       "creatorPotential": "one_off",
-      "score": 49,
+      "score": 48,
       "lane": null,
       "firstSeenAt": 1784281357983,
       "lastSeenAt": 1794823615019,
@@ -1710,7 +1710,7 @@
       "url": "http://www.bilibili.com/video/av115041370113675",
       "upId": "396007926",
       "upName": "制理Ai",
-      "play": 129831,
+      "play": 130264,
       "pubTime": 1755392218000,
       "duration": "0:11",
       "category": "同人创作",
@@ -1724,7 +1724,7 @@
       "score": 47,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1797270974201,
+      "lastSeenAt": 1797845629544,
       "sourceQueries": [
         "legacy-published",
         "凡人修仙传 二创",
@@ -1744,59 +1744,12 @@
       "riskFlags": [],
       "policyReason": "疑似轻度剪辑，需人工确认原创性",
       "stats": {
-        "play": 129831,
-        "like": 2330,
+        "play": 130264,
+        "like": 2333,
         "coin": 165,
-        "favorite": 3041,
+        "favorite": 3048,
         "reply": 93,
         "danmaku": 12
-      }
-    },
-    {
-      "id": "BV18YMdz2EDx",
-      "bvid": "BV18YMdz2EDx",
-      "title": "对不起了紫灵，这把我选文思月～【凡人修仙传】",
-      "description": "-",
-      "cover": "https://i0.hdslb.com/bfs/archive/58fc81b71830f5e9e4e1135bea92390b2b1fff1f.jpg",
-      "url": "http://www.bilibili.com/video/av114840999824084",
-      "upId": "213329517",
-      "upName": "动漫制作组",
-      "play": 68801,
-      "pubTime": 1752334932000,
-      "duration": "0:52",
-      "category": "趣味整活",
-      "confidence": 0.7,
-      "classificationSource": "model",
-      "classificationReason": "以凡人修仙传角色选择为主题的趣味整活内容",
-      "contentNature": "secondary_creation",
-      "originality": "light_edit",
-      "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 47,
-      "lane": null,
-      "firstSeenAt": 1791192844647,
-      "lastSeenAt": 1797270974201,
-      "sourceQueries": [
-        "凡人修仙传 二创",
-        "凡人官方二创大会",
-        "韩立 二创",
-        "凡人修仙传 小剧场",
-        "凡人修仙传 混剪 手书",
-        "凡人修仙传 鬼畜 整活",
-        "南宫婉 二创"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "疑似轻度剪辑，需人工确认原创性",
-      "stats": {
-        "play": 68801,
-        "like": 1137,
-        "coin": 168,
-        "favorite": 1665,
-        "reply": 163,
-        "danmaku": 20
       }
     },
     {
@@ -1964,6 +1917,53 @@
         "favorite": 4,
         "reply": 4,
         "danmaku": 0
+      }
+    },
+    {
+      "id": "BV18YMdz2EDx",
+      "bvid": "BV18YMdz2EDx",
+      "title": "对不起了紫灵，这把我选文思月～【凡人修仙传】",
+      "description": "-",
+      "cover": "https://i0.hdslb.com/bfs/archive/58fc81b71830f5e9e4e1135bea92390b2b1fff1f.jpg",
+      "url": "http://www.bilibili.com/video/av114840999824084",
+      "upId": "213329517",
+      "upName": "动漫制作组",
+      "play": 69026,
+      "pubTime": 1752334932000,
+      "duration": "0:52",
+      "category": "趣味整活",
+      "confidence": 0.7,
+      "classificationSource": "model",
+      "classificationReason": "以凡人修仙传角色选择为主题的趣味整活内容",
+      "contentNature": "secondary_creation",
+      "originality": "light_edit",
+      "eventTag": null,
+      "creatorPotential": "one_off",
+      "score": 46,
+      "lane": null,
+      "firstSeenAt": 1791192844647,
+      "lastSeenAt": 1797845629544,
+      "sourceQueries": [
+        "凡人修仙传 二创",
+        "凡人官方二创大会",
+        "韩立 二创",
+        "凡人修仙传 小剧场",
+        "凡人修仙传 混剪 手书",
+        "凡人修仙传 鬼畜 整活",
+        "南宫婉 二创"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [],
+      "policyReason": "疑似轻度剪辑，需人工确认原创性",
+      "stats": {
+        "play": 69026,
+        "like": 1140,
+        "coin": 168,
+        "favorite": 1671,
+        "reply": 163,
+        "danmaku": 20
       }
     },
     {
