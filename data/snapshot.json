@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798254477996,
+  "generatedAt": 1798264635274,
   "series": {
     "title": "凡人修仙传",
     "seasonId": "28747",
@@ -75,11 +75,11 @@
     "cover": "https://i0.hdslb.com/bfs/bangumi/image/37158f7e4287df58e7315fb6583e77f1baa51d81.jpg",
     "newEp": {
       "desc": "6月13日起 每周六11:00",
-      "id": 3854829,
-      "is_new": 0,
-      "title": "205"
+      "id": 3854830,
+      "is_new": 1,
+      "title": "206"
     },
-    "totalCount": 327,
+    "totalCount": 329,
     "episodes": [
       {
         "ep": 1,
@@ -3694,6 +3694,18 @@
         "playUrl": "https://www.bilibili.com/bangumi/play/ep4292449"
       },
       {
+        "ep": 206,
+        "epRaw": "206",
+        "longTitle": "慕兰之战30",
+        "bvid": "BV1aFUizfEWC",
+        "aid": 117808000206751,
+        "cover": "http://i0.hdslb.com/bfs/archive/4b4631db0073119745d6caf2c9543fd6a905b90c.jpg",
+        "pubTime": 1797650100000,
+        "duration": 51000,
+        "link": "https://www.bilibili.com/bangumi/play/ep4292450",
+        "playUrl": "https://www.bilibili.com/bangumi/play/ep4292450"
+      },
+      {
         "ep": 181,
         "epRaw": "181",
         "longTitle": "慕兰之战05",
@@ -3997,13 +4009,25 @@
         "ep": 206,
         "epRaw": "206",
         "longTitle": "慕兰之战30",
-        "bvid": "BV1aFUizfEWC",
-        "aid": 117808000206751,
-        "cover": "http://i0.hdslb.com/bfs/archive/231c154ea9d0f73393856ddd08bbb155da89d6b5.jpg",
-        "pubTime": 1797650100000,
-        "duration": 51000,
-        "link": "https://www.bilibili.com/bangumi/play/ep4292450",
-        "playUrl": "https://www.bilibili.com/bangumi/play/ep4292450"
+        "bvid": "BV1SDSGz8Emo",
+        "aid": 117849238537376,
+        "cover": "http://i0.hdslb.com/bfs/archive/4b4631db0073119745d6caf2c9543fd6a905b90c.jpg",
+        "pubTime": 1798254000000,
+        "duration": 1262000,
+        "link": "https://www.bilibili.com/bangumi/play/ep3854830",
+        "playUrl": "https://www.bilibili.com/bangumi/play/ep3854830"
+      },
+      {
+        "ep": 207,
+        "epRaw": "207",
+        "longTitle": "慕兰之战31",
+        "bvid": "BV1EeSGzGEsZ",
+        "aid": 117849087608699,
+        "cover": "http://i0.hdslb.com/bfs/archive/2b5e08c93bab2a5bcbf23372a21a934b38e7b8e3.jpg",
+        "pubTime": 1798254900000,
+        "duration": 48000,
+        "link": "https://www.bilibili.com/bangumi/play/ep4292451",
+        "playUrl": "https://www.bilibili.com/bangumi/play/ep4292451"
       }
     ]
   },
@@ -22725,9 +22749,28 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797657369049,
-      "lastSuccess": 1797657369049,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
       "videos": [
+        {
+          "bvid": "BV1CZUVzDE2T",
+          "aid": 117811405980658,
+          "title": "凡人修仙传 206 集：被困血罗罩危局压顶！破禁珠无效，韩立另藏辟邪神雷底牌",
+          "description": "预告解析，希望大家喜欢！",
+          "cover": "https://i2.hdslb.com/bfs/archive/4890f531a45b75b490cf54673dae82dd3819591d.jpg",
+          "pubTime": 1797660105000,
+          "duration": "36:26",
+          "play": 3859,
+          "videoUrl": "http://www.bilibili.com/video/av117811405980658",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1efyczoEyp",
           "aid": 117771492920027,
@@ -23746,9 +23789,47 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797657369049,
-      "lastSuccess": 1797657369049,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
       "videos": [
+        {
+          "bvid": "BV1hxS3zZEe8",
+          "aid": 117847946692388,
+          "title": "凡人修仙传 206 集前瞻：一颗雷珠炸穿血罗罩！元明灯焰炼就绝杀，韩立化虹破围而出",
+          "description": "预告解析，希望大家喜欢！正片将于11点更新，链接已放评论区置顶！",
+          "cover": "https://i0.hdslb.com/bfs/archive/e966274a8b191eccfdfd3a6524ae8699209afa85.jpg",
+          "pubTime": 1798253100000,
+          "duration": "18:55",
+          "play": 7660,
+          "videoUrl": "http://www.bilibili.com/video/av117847946692388",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立"
+          ],
+          "discoveredBy": "episode-search"
+        },
+        {
+          "bvid": "BV1QrUVzaE76",
+          "aid": 117811322095258,
+          "title": "凡人修仙传 206 集：血罗罩内十人苦战！韩立雷珠一出，辟邪神雷率先破罩而出",
+          "description": "预告解析，希望大家喜欢！",
+          "cover": "https://i0.hdslb.com/bfs/archive/e966274a8b191eccfdfd3a6524ae8699209afa85.jpg",
+          "pubTime": 1797658413000,
+          "duration": "26:20",
+          "play": 21965,
+          "videoUrl": "http://www.bilibili.com/video/av117811322095258",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV13wUiztEjn",
           "aid": 117808050471139,
@@ -31360,9 +31441,29 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797657369049,
-      "lastSuccess": 1797657369049,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
       "videos": [
+        {
+          "bvid": "BV1k7mDzSEE1",
+          "aid": 117795954164847,
+          "title": "【凡人修仙传206集】房宗主施展血罗罩大计，困住十大元婴，韩立破罩救人惊遇第四神师",
+          "description": "-",
+          "cover": "https://i1.hdslb.com/bfs/archive/76e604ac221e7d716eca03adeb0fb3fe175a26f3.jpg",
+          "pubTime": 1797649800000,
+          "duration": "20:18",
+          "play": 3854,
+          "videoUrl": "http://www.bilibili.com/video/av117795954164847",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1y3mDz9Eok",
           "aid": 117796021274944,
@@ -36231,9 +36332,47 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797657369049,
-      "lastSuccess": 1797657369049,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
       "videos": [
+        {
+          "bvid": "BV1yqSuzkEwR",
+          "aid": 117846722021158,
+          "title": "凡人修仙传 206 集解析：赌战生死局拉开，血尸横空出世，天南与慕兰正面死斗",
+          "description": "-",
+          "cover": "https://i2.hdslb.com/bfs/archive/89b81d1bc50f57d93b331fe313b2c1613a488e9a.jpg",
+          "pubTime": 1798253100000,
+          "duration": "31:31",
+          "play": 1043,
+          "videoUrl": "http://www.bilibili.com/video/av117846722021158",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "天南"
+          ],
+          "discoveredBy": "episode-search"
+        },
+        {
+          "bvid": "BV1zKU5zLEsw",
+          "aid": 117811053660633,
+          "title": "《凡人修仙传》206集解析：大阵笼罩决斗场，慕兰方步步紧逼，天南阵营压力陡增",
+          "description": "",
+          "cover": "https://i1.hdslb.com/bfs/archive/8b2fdb2b1c65375e95dc3ff5e82a0fc3103687a3.jpg",
+          "pubTime": 1797654393000,
+          "duration": "23:48",
+          "play": 7392,
+          "videoUrl": "http://www.bilibili.com/video/av117811053660633",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "天南"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1ZtUizzEdd",
           "aid": 117807765259849,
@@ -36603,9 +36742,49 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797657369049,
-      "lastSuccess": 1797657369049,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
       "videos": [
+        {
+          "bvid": "BV1STULzYEL1",
+          "aid": 117812798425401,
+          "title": "【凡人修仙传206集】韩立被困血罗罩不慌不忙，反复测试破罩之法，雷珠一出成功脱困，转头对上元婴后期田锺",
+          "description": "-",
+          "cover": "https://i0.hdslb.com/bfs/archive/9098e6ba150996001631fdcacfccf29389126008.jpg",
+          "pubTime": 1797680792000,
+          "duration": "20:56",
+          "play": 1688,
+          "videoUrl": "http://www.bilibili.com/video/av117812798425401",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
+        {
+          "bvid": "BV16omZzKEpH",
+          "aid": 117801675129014,
+          "title": "凡人修仙传206集：血罗罩秘术困住十大元婴，韩立隐忍等候时机，雷珠破罩救人，却撞上慕兰隐藏的第四神师田锺",
+          "description": "-",
+          "cover": "https://i0.hdslb.com/bfs/archive/5b290566350b9c7ba8692f1bb57afcd65c03ad9d.jpg",
+          "pubTime": 1797649440000,
+          "duration": "20:22",
+          "play": 2524,
+          "videoUrl": "http://www.bilibili.com/video/av117801675129014",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1mYyczyEuL",
           "aid": 117771778131058,
@@ -50980,8 +51159,8 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1794866785821,
-      "lastSuccess": 1794866785821,
+      "lastFetched": 1798264616698,
+      "lastSuccess": 1798264616698,
       "videos": [
         {
           "bvid": "BV189K46kEWw",
@@ -51530,7 +51709,7 @@
           "cover": "https://i2.hdslb.com/bfs/archive/6df81c3659c042039b9e3812a09a9cd4ce8729e2.jpg",
           "pubTime": 1780211900000,
           "duration": "17:12",
-          "play": 4232,
+          "play": 4475,
           "videoUrl": "http://www.bilibili.com/video/av116667937984887",
           "matched": true,
           "ep": 3,
@@ -52283,9 +52462,28 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797068211405,
-      "lastSuccess": 1797068211405,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
       "videos": [
+        {
+          "bvid": "BV1x7SgzLEFc",
+          "aid": 117846621362422,
+          "title": "凡人修仙传 206集  边界之战打响，韩立破血罗罩脱困，遇木兰第四神师。",
+          "description": "",
+          "cover": "https://i2.hdslb.com/bfs/archive/d2b89f2899e58bf3e9cb49ac9b8240e0fa48e83e.jpg",
+          "pubTime": 1798253100000,
+          "duration": "21:35",
+          "play": 1052,
+          "videoUrl": "http://www.bilibili.com/video/av117846621362422",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1FyCozQELA",
           "aid": 117768171098386,
@@ -53758,9 +53956,29 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797657369049,
-      "lastSuccess": 1797657369049,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
       "videos": [
+        {
+          "bvid": "BV1sRUVzXEdA",
+          "aid": 117811372367132,
+          "title": "韩立被困血罗罩为何没有立刻破禁？六位元婴后期正式开打！韩立又是如何破除血罗罩？凡人206集剧情前瞻",
+          "description": "每周更新凡人剧情前瞻\n第三十六期预告后续剧情解说，\n周一到周五不定期跟新凡人人物功法等解读\n求点赞关注，非常感谢观众老爷们了！\n求推流，求求各位道友点赞 视频才能更好的被推荐",
+          "cover": "https://i1.hdslb.com/bfs/archive/0588592583d9184b9fa2278c5c8d73c47dee7286.jpg",
+          "pubTime": 1797658926000,
+          "duration": "17:7",
+          "play": 113001,
+          "videoUrl": "http://www.bilibili.com/video/av117811372367132",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1t5ywz2Eta",
           "aid": 117771660696874,
@@ -63634,9 +63852,28 @@
       "note": "按集搜索发现",
       "source": "search-backfill",
       "error": null,
-      "lastFetched": 1797657369049,
-      "lastSuccess": 1797657369049,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
       "videos": [
+        {
+          "bvid": "BV1s7SgzLENY",
+          "aid": 117846621357201,
+          "title": "凡人修仙传 206集  边界之战打响，韩立破血罗罩脱困，遇慕兰第四神师。",
+          "description": "",
+          "cover": "https://i2.hdslb.com/bfs/archive/d2b89f2899e58bf3e9cb49ac9b8240e0fa48e83e.jpg",
+          "pubTime": 1798253100000,
+          "duration": "21:35",
+          "play": 516,
+          "videoUrl": "http://www.bilibili.com/video/av117846621357201",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立"
+          ],
+          "discoveredBy": "episode-search"
+        },
         {
           "bvid": "BV1F6CozsEBg",
           "aid": 117768154319527,
@@ -63649,6 +63886,25 @@
           "videoUrl": "http://www.bilibili.com/video/av117768154319527",
           "matched": true,
           "ep": 204,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立"
+          ],
+          "discoveredBy": "episode-search"
+        },
+        {
+          "bvid": "BV19qkhziEac",
+          "aid": 117732536224468,
+          "title": "凡人修仙传 206集 韩立中计被困血罗罩，双方大军厮杀开战！",
+          "description": "",
+          "cover": "https://i0.hdslb.com/bfs/archive/b5c7f377cf9706befe1f145fa622f3b2a3e04c14.jpg",
+          "pubTime": 1796456288000,
+          "duration": "24:42",
+          "play": 1173,
+          "videoUrl": "http://www.bilibili.com/video/av117732536224468",
+          "matched": true,
+          "ep": 206,
           "isCompilation": false,
           "contentType": "episode",
           "characters": [
@@ -65216,6 +65472,106 @@
       ],
       "recentTitles": [
         "《凡人修仙传》第2集｜青牛镇 · 炼骨崖的考验"
+      ]
+    },
+    {
+      "uid": "3747593616099582",
+      "name": "28637893",
+      "alias": [],
+      "note": "按集搜索发现",
+      "source": "search-backfill",
+      "error": null,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
+      "videos": [
+        {
+          "bvid": "BV1fkSjzHEff",
+          "aid": 117850731712804,
+          "title": "凡人修仙传206集解析",
+          "description": "-",
+          "cover": "https://i1.hdslb.com/bfs/archive/17322445e9d0e3c0367670664d9b9a3e8710a6df.jpg",
+          "pubTime": 1798259569000,
+          "duration": "2:52",
+          "play": 16,
+          "videoUrl": "http://www.bilibili.com/video/av117850731712804",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [],
+          "discoveredBy": "episode-search"
+        }
+      ],
+      "recentTitles": [
+        "凡人修仙传206集解析"
+      ]
+    },
+    {
+      "uid": "3747581056256879",
+      "name": "专注漫创",
+      "alias": [],
+      "note": "按集搜索发现",
+      "source": "search-backfill",
+      "error": null,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
+      "videos": [
+        {
+          "bvid": "BV1nKU5zLE1W",
+          "aid": 117811053597132,
+          "title": "凡人修仙传第206集，天南慕兰巅峰战开！韩立破禁,秒杀元婴对战第四神师！",
+          "description": "",
+          "cover": "https://i2.hdslb.com/bfs/archive/8900c88f93af2aca3d5f95b002dbe73d0051b042.jpg",
+          "pubTime": 1797654415000,
+          "duration": "13:0",
+          "play": 12403,
+          "videoUrl": "http://www.bilibili.com/video/av117811053597132",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [
+            "韩立",
+            "天南",
+            "元婴"
+          ],
+          "discoveredBy": "episode-search"
+        }
+      ],
+      "recentTitles": [
+        "凡人修仙传第206集，天南慕兰巅峰战开！韩立破禁,秒杀元婴对战第四神师！"
+      ]
+    },
+    {
+      "uid": "333464651",
+      "name": "实践哥Li",
+      "alias": [],
+      "note": "按集搜索发现",
+      "source": "search-backfill",
+      "error": null,
+      "lastFetched": 1798264594575,
+      "lastSuccess": 1798264594575,
+      "videos": [
+        {
+          "bvid": "BV1cqSjzdEqS",
+          "aid": 117850782047223,
+          "title": "边界之战最大的变数来了？《凡人修仙传》206逐帧解析",
+          "description": "凡人修仙传206集",
+          "cover": "https://i2.hdslb.com/bfs/archive/b503e7b8fe0b3fdaaad59a0e53943a7573ceaf1d.jpg",
+          "pubTime": 1798261458000,
+          "duration": "11:41",
+          "play": 932,
+          "videoUrl": "http://www.bilibili.com/video/av117850782047223",
+          "matched": true,
+          "ep": 206,
+          "isCompilation": false,
+          "contentType": "episode",
+          "characters": [],
+          "discoveredBy": "episode-search"
+        }
+      ],
+      "recentTitles": [
+        "边界之战最大的变数来了？《凡人修仙传》206逐帧解析"
       ]
     }
   ]
