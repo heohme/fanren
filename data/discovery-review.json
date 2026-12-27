@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1798357468509,
+  "generatedAt": 1798392571966,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
   "summary": {
     "total": 2000,
     "approved": 23,
-    "review": 46,
-    "rejected": 1931
+    "review": 44,
+    "rejected": 1933
   },
   "lanes": {
     "event_spotlight": [],
@@ -61,7 +61,7 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 68,
+      "score": 69,
       "lane": null,
       "firstSeenAt": 1793613221173,
       "lastSeenAt": 1794823615019,
@@ -592,48 +592,6 @@
         "favorite": 774,
         "reply": 0,
         "danmaku": 271
-      }
-    },
-    {
-      "id": "BV12MziYDEpZ",
-      "bvid": "BV12MziYDEpZ",
-      "title": "【翻唱】和原唱声音超像的『凡人』【凡人修仙传】",
-      "description": "原唱：段奥娟\n翻唱：秦曲曲\n混音：@砚青君  \n动态歌词感谢：@阿雀衔花  @应钟Clochette  \n————————————————————\n@DD日报  @DD情报局  可以帮忙转发一下吗~",
-      "cover": "https://i0.hdslb.com/bfs/archive/c0939b361a645fe6a2aa1e76175203d12212a7fa.jpg",
-      "url": "http://www.bilibili.com/video/av113563582599115",
-      "upId": "73857541",
-      "upName": "秦曲曲",
-      "play": 48593,
-      "pubTime": 1732842972000,
-      "duration": "4:20",
-      "category": "音乐配音",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "翻唱《凡人修仙传》相关歌曲，属于二次音乐创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 57,
-      "lane": null,
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 配音 翻唱"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 48593,
-        "like": 0,
-        "coin": 0,
-        "favorite": 822,
-        "reply": 0,
-        "danmaku": 80
       }
     },
     {
@@ -1359,47 +1317,6 @@
       }
     },
     {
-      "id": "BV1ocs4esEPE",
-      "bvid": "BV1ocs4esEPE",
-      "title": "【凡人修仙传】凡人功法篇之《长春功》：韩立踏入仙途的启蒙功法",
-      "description": "",
-      "cover": "https://i2.hdslb.com/bfs/archive/8323db9f17c7ce3c6e573fe0505bc25c20cf2066.jpg",
-      "url": "http://www.bilibili.com/video/av113033053668765",
-      "upId": "490056685",
-      "upName": "夜半流火",
-      "play": 21153,
-      "pubTime": 1724747695000,
-      "duration": "1:27",
-      "category": "人物志",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "围绕凡人修仙传中韩立的启蒙功法《长春功》展开的专题内容",
-      "contentNature": "character_or_lore",
-      "originality": "original",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 50,
-      "lane": null,
-      "firstSeenAt": 1790585738979,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "人物/设定内容不足 3 分钟，需确认不是竖屏剪辑",
-      "stats": {
-        "play": 21153,
-        "like": 0,
-        "coin": 0,
-        "favorite": 68,
-        "reply": 0,
-        "danmaku": 3
-      }
-    },
-    {
       "id": "BV1hP4y1Z7yE",
       "bvid": "BV1hP4y1Z7yE",
       "title": "凡人修仙传中的法术、功法和秘术是如何划分的？【凡人修仙传设定总结整理】",
@@ -1948,7 +1865,7 @@
       "score": 46,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1798357468509,
+      "lastSeenAt": 1798392571966,
       "sourceQueries": [
         "凡人修仙传 混剪 手书"
       ],
