@@ -1,6 +1,6 @@
 {
-  "generatedAt": 1798447741124,
-  "mode": "fresh",
+  "generatedAt": 1798452979618,
+  "mode": "history",
   "taxonomyVersion": 2,
   "policyVersion": 1,
   "model": "doubao-seed-2-0-mini-260428",
@@ -13,11 +13,11 @@
     "同人创作"
   ],
   "counts": {
-    "人物志": 2,
-    "剧情二创": 4,
+    "人物志": 1,
+    "剧情二创": 3,
     "趣味整活": 5,
-    "混剪手书": 5,
-    "音乐配音": 5,
+    "混剪手书": 4,
+    "音乐配音": 4,
     "同人创作": 2
   },
   "lanes": {
@@ -26,67 +26,28 @@
     "hidden_gem": [],
     "new_creator_watch": [],
     "archive": [
-      "BV1LcKS67Efe",
       "BV1ffMM6VEb2",
-      "BV1F33P6rEJy",
+      "BV1LcKS67Efe",
       "BV12eE16HEAa",
       "BV1M3TM6WEP6",
       "BV1fyjH6zEdR",
       "BV1XMG36SEqX",
       "BV19b7p6YESX",
-      "BV1gGinBaE1z",
       "BV1fJr3BYExB",
-      "BV1gjEr6EErF",
       "BV1G2CrBLEo9",
       "BV1rMWDzpEz5",
       "BV1omgx6aEvq",
-      "BV19w4m1X7xU",
       "BV14KS3YGEk9",
       "BV16nABzPEmQ",
+      "BV19w4m1X7xU",
       "BV1MsarzFEoz",
       "BV1PLSwYLEqX",
       "BV1QGebziE1r",
       "BV1684y1k7TA",
-      "BV1bMJCzvEBm",
       "BV1V9AUzHEzJ"
     ]
   },
   "items": [
-    {
-      "id": "BV1LcKS67Efe",
-      "bvid": "BV1LcKS67Efe",
-      "title": "顶疯作案，掩月之巅【凡人官方二创大会】",
-      "description": "-",
-      "cover": "https://i2.hdslb.com/bfs/archive/cd4b011aa630a81defab51abcdecb1d17887939a.jpg",
-      "url": "http://www.bilibili.com/video/av116832321148420",
-      "upId": "249295355",
-      "upName": "么鸣堂",
-      "play": 1162947,
-      "pubTime": 1782719842000,
-      "duration": "2:23",
-      "category": "趣味整活",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "参与凡人官方二创大会的趣味整活类二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": "凡人官方二创大会",
-      "creatorPotential": "observe",
-      "score": 78,
-      "lane": "archive",
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1797270974201,
-      "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 二创",
-        "凡人官方二创大会",
-        "凡人修仙传 鬼畜 整活"
-      ],
-      "discoveryModes": [
-        "history",
-        "fresh"
-      ]
-    },
     {
       "id": "BV1ffMM6VEb2",
       "bvid": "BV1ffMM6VEb2",
@@ -119,34 +80,38 @@
       ]
     },
     {
-      "id": "BV1F33P6rEJy",
-      "bvid": "BV1F33P6rEJy",
-      "title": "⚡️新宝岛⚡️别打了，来跳舞吧！【凡人官方二创大会】",
-      "description": "本视频基于《凡人修仙传》人物\n使用的音乐为《新宝岛》\n整一波文艺复兴\n使用 updream 制作完成\nB站官方AI制作工具，值得大家一试\nhttps://www.updream.cn/\n购买会员填写邀请码：Tc7qft7tD4\n您可以获得对应的积分奖励",
-      "cover": "https://i1.hdslb.com/bfs/archive/bc8bb8df58542341da90bc4f8f07021ea860bb23.jpg",
-      "url": "http://www.bilibili.com/video/av116993197874674",
-      "upId": "171452765",
-      "upName": "卡布奇诺ultra",
-      "play": 13412,
-      "pubTime": 1785206901000,
-      "duration": "1:32",
-      "category": "混剪手书",
-      "confidence": 0.95,
+      "id": "BV1LcKS67Efe",
+      "bvid": "BV1LcKS67Efe",
+      "title": "顶疯作案，掩月之巅【凡人官方二创大会】",
+      "description": "-",
+      "cover": "https://i2.hdslb.com/bfs/archive/cd4b011aa630a81defab51abcdecb1d17887939a.jpg",
+      "url": "http://www.bilibili.com/video/av116832321148420",
+      "upId": "249295355",
+      "upName": "么鸣堂",
+      "play": 1169305,
+      "pubTime": 1782719842000,
+      "duration": "2:23",
+      "category": "趣味整活",
+      "confidence": 0.9,
       "classificationSource": "model",
-      "classificationReason": "基于凡人修仙传人物结合《新宝岛》舞蹈的二创内容，参与官方二创大会",
+      "classificationReason": "参与凡人官方二创大会的趣味整活类二次创作",
       "contentNature": "secondary_creation",
       "originality": "deep_adaptation",
       "eventTag": "凡人官方二创大会",
-      "creatorPotential": "recommend",
+      "creatorPotential": "observe",
       "score": 77,
       "lane": "archive",
-      "firstSeenAt": 1794823615019,
-      "lastSeenAt": 1794823615019,
+      "firstSeenAt": 1784281357983,
+      "lastSeenAt": 1798452979618,
       "sourceQueries": [
+        "legacy-published",
+        "凡人修仙传 二创",
+        "凡人官方二创大会",
         "凡人修仙传 鬼畜 整活"
       ],
       "discoveryModes": [
-        "history"
+        "history",
+        "fresh"
       ]
     },
     {
@@ -292,7 +257,7 @@
       "url": "http://www.bilibili.com/video/av116821432800888",
       "upId": "1172349285",
       "upName": "韩历飞羽666",
-      "play": 761007,
+      "play": 762766,
       "pubTime": 1782553956000,
       "duration": "2:58",
       "category": "剧情二创",
@@ -306,7 +271,7 @@
       "score": 72,
       "lane": "archive",
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1797845629544,
+      "lastSeenAt": 1798452979618,
       "sourceQueries": [
         "legacy-published",
         "凡人修仙传 二创",
@@ -318,38 +283,6 @@
       "discoveryModes": [
         "history",
         "fresh"
-      ]
-    },
-    {
-      "id": "BV1gGinBaE1z",
-      "bvid": "BV1gGinBaE1z",
-      "title": "极阴岛是我的家乡—玄骨上人",
-      "description": "凡人修仙传\n玄骨翻唱大东北是我的家乡",
-      "cover": "https://i2.hdslb.com/bfs/archive/5c074c1b150367cb1a0aa823b171dc3f19ff8d2a.jpg",
-      "url": "http://www.bilibili.com/video/av115837851671045",
-      "upId": "318085691",
-      "upName": "-时间孤影-",
-      "play": 422860,
-      "pubTime": 1767545380000,
-      "duration": "2:25",
-      "category": "音乐配音",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "该内容为《凡人修仙传》角色玄骨的翻唱创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 69,
-      "lane": "archive",
-      "firstSeenAt": 1791798094018,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "凡人修仙传 配音 翻唱",
-        "凡人官方二创大会"
-      ],
-      "discoveryModes": [
-        "history"
       ]
     },
     {
@@ -382,44 +315,6 @@
       ],
       "discoveryModes": [
         "history"
-      ]
-    },
-    {
-      "id": "BV1gjEr6EErF",
-      "bvid": "BV1gjEr6EErF",
-      "title": "韩立对阵慕兰圣女  【凡人修仙传二创】",
-      "description": "呜呜道友们都准备好了赶紧上线吧！！！！！！\n道友们可以先拿这个视频解解馋\n个人对ai漫剧的探索\n@五粮液官方商城  @不动的ACG大图书馆",
-      "cover": "https://i0.hdslb.com/bfs/archive/ce74a7989c606026a447656f47cb69ac45df63ed.jpg",
-      "url": "http://www.bilibili.com/video/av116733100760467",
-      "upId": "87300362",
-      "upName": "wyonlyblue",
-      "play": 252579,
-      "pubTime": 1781233200000,
-      "duration": "9:31",
-      "category": "剧情二创",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "该视频为基于《凡人修仙传》的AI漫剧二创内容，属于剧情改写类创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 66,
-      "lane": "archive",
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 二创",
-        "凡人官方二创大会",
-        "凡人修仙传 小剧场",
-        "凡人修仙传 MMD 同人动画",
-        "韩立 二创",
-        "凡人修仙传 同人"
-      ],
-      "discoveryModes": [
-        "history",
-        "fresh"
       ]
     },
     {
@@ -520,39 +415,6 @@
       ]
     },
     {
-      "id": "BV19w4m1X7xU",
-      "bvid": "BV19w4m1X7xU",
-      "title": "韩立单曲《人生如棋，落子无悔》",
-      "description": "原创曲\n祝贺凡人修仙传100集，真的太好看了",
-      "cover": "https://i2.hdslb.com/bfs/archive/e3340ae07da78392e22039da86b0b4ad9ae0a00f.jpg",
-      "url": "http://www.bilibili.com/video/av1104226650",
-      "upId": "59905809",
-      "upName": "哦呼w",
-      "play": 659350,
-      "pubTime": 1714813500000,
-      "duration": "2:50",
-      "category": "音乐配音",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "为凡人修仙传创作的原创歌曲，属于音乐类二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 61,
-      "lane": "archive",
-      "firstSeenAt": 1791798094018,
-      "lastSeenAt": 1796644818333,
-      "sourceQueries": [
-        "凡人修仙传 混剪 手书",
-        "凡人修仙传 配音 翻唱",
-        "凡人修仙传 鬼畜 整活"
-      ],
-      "discoveryModes": [
-        "history"
-      ]
-    },
-    {
       "id": "BV14KS3YGEk9",
       "bvid": "BV14KS3YGEk9",
       "title": "归期未有期【凡人修仙传手书/动画】",
@@ -611,6 +473,39 @@
       "sourceQueries": [
         "韩立 二创",
         "凡人修仙传 二创"
+      ],
+      "discoveryModes": [
+        "history"
+      ]
+    },
+    {
+      "id": "BV19w4m1X7xU",
+      "bvid": "BV19w4m1X7xU",
+      "title": "韩立单曲《人生如棋，落子无悔》",
+      "description": "原创曲\n祝贺凡人修仙传100集，真的太好看了",
+      "cover": "https://i2.hdslb.com/bfs/archive/e3340ae07da78392e22039da86b0b4ad9ae0a00f.jpg",
+      "url": "http://www.bilibili.com/video/av1104226650",
+      "upId": "59905809",
+      "upName": "哦呼w",
+      "play": 659350,
+      "pubTime": 1714813500000,
+      "duration": "2:50",
+      "category": "音乐配音",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "为凡人修仙传创作的原创歌曲，属于音乐类二次创作",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "observe",
+      "score": 60,
+      "lane": "archive",
+      "firstSeenAt": 1791798094018,
+      "lastSeenAt": 1796644818333,
+      "sourceQueries": [
+        "凡人修仙传 混剪 手书",
+        "凡人修仙传 配音 翻唱",
+        "凡人修仙传 鬼畜 整活"
       ],
       "discoveryModes": [
         "history"
@@ -741,37 +636,6 @@
       ]
     },
     {
-      "id": "BV1bMJCzvEBm",
-      "bvid": "BV1bMJCzvEBm",
-      "title": "凡人修仙传世界观：基础设定和升级体系是如何逐渐完善的？",
-      "description": "",
-      "cover": "https://i0.hdslb.com/bfs/archive/d0be8a1a0e1e8804eba88c71140c7e11bea0c30e.jpg",
-      "url": "http://www.bilibili.com/video/av115253216023179",
-      "upId": "3546884547283661",
-      "upName": "晨枫动漫",
-      "play": 21026,
-      "pubTime": 1758626033000,
-      "duration": "10:19",
-      "category": "人物志",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "围绕凡人修仙传世界观基础设定与升级体系展开的专题内容",
-      "contentNature": "character_or_lore",
-      "originality": "original",
-      "eventTag": null,
-      "creatorPotential": "observe",
-      "score": 60,
-      "lane": "archive",
-      "firstSeenAt": 1784526884576,
-      "lastSeenAt": 1796644818333,
-      "sourceQueries": [
-        "凡人修仙传 人物志 设定"
-      ],
-      "discoveryModes": [
-        "history"
-      ]
-    },
-    {
       "id": "BV1V9AUzHEzJ",
       "bvid": "BV1V9AUzHEzJ",
       "title": "凡人二创：银月要做大的！",
@@ -794,7 +658,7 @@
       "score": 60,
       "lane": "archive",
       "firstSeenAt": 1793613221173,
-      "lastSeenAt": 1797845629544,
+      "lastSeenAt": 1798452979618,
       "sourceQueries": [
         "凡人修仙传 二创",
         "凡人修仙传 MMD 同人动画",
