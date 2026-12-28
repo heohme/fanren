@@ -1,13 +1,13 @@
 {
-  "generatedAt": 1798392571966,
+  "generatedAt": 1798447741124,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
   "summary": {
     "total": 2000,
     "approved": 23,
-    "review": 44,
-    "rejected": 1933
+    "review": 41,
+    "rejected": 1936
   },
   "lanes": {
     "event_spotlight": [],
@@ -29,9 +29,9 @@
       "BV1G2CrBLEo9",
       "BV1rMWDzpEz5",
       "BV1omgx6aEvq",
+      "BV19w4m1X7xU",
       "BV14KS3YGEk9",
       "BV16nABzPEmQ",
-      "BV19w4m1X7xU",
       "BV1MsarzFEoz",
       "BV1PLSwYLEqX",
       "BV1QGebziE1r",
@@ -249,6 +249,54 @@
       }
     },
     {
+      "id": "BV1SeZ2BZER5",
+      "bvid": "BV1SeZ2BZER5",
+      "title": "Seedance2.0 韩立携修仙女团新春拜年",
+      "description": "韩立携修仙界女团(紫灵，元瑶，宋玉，柳玉，梅凝，慕沛灵)给各位道友拜年了，量大管饱\nps:原视频清晰度有问题，重新上传了\n除夕通宵爆肝制作，Seedance2.0历时20小时，700积分。希望诸位道友喜欢",
+      "cover": "https://i0.hdslb.com/bfs/archive/6799a33b9ad249da5e502728ce9b8a49bc79ef1e.jpg",
+      "url": "http://www.bilibili.com/video/av116086641000603",
+      "upId": "642313631",
+      "upName": "TL0U",
+      "play": 75236,
+      "pubTime": 1771341738000,
+      "duration": "1:53",
+      "category": "趣味整活",
+      "confidence": 0.9,
+      "classificationSource": "model",
+      "classificationReason": "自制韩立携修仙女团拜年的MMD二次创作内容",
+      "contentNature": "secondary_creation",
+      "originality": "deep_adaptation",
+      "eventTag": null,
+      "creatorPotential": "recommend",
+      "score": 61,
+      "lane": null,
+      "firstSeenAt": 1788166338588,
+      "lastSeenAt": 1797270974201,
+      "sourceQueries": [
+        "凡人修仙传 MMD 同人动画",
+        "凡人官方二创大会",
+        "韩立 二创",
+        "南宫婉 二创",
+        "凡人修仙传 法宝 功法 人物",
+        "凡人修仙传 二创"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [
+        "uncertain"
+      ],
+      "policyReason": "内容可收录，但需人工复核分类或风险",
+      "stats": {
+        "play": 75236,
+        "like": 3947,
+        "coin": 698,
+        "favorite": 2460,
+        "reply": 187,
+        "danmaku": 136
+      }
+    },
+    {
       "id": "BV1vaMv62EU6",
       "bvid": "BV1vaMv62EU6",
       "title": "韩立的幸福生活11",
@@ -374,54 +422,6 @@
       }
     },
     {
-      "id": "BV1SeZ2BZER5",
-      "bvid": "BV1SeZ2BZER5",
-      "title": "Seedance2.0 韩立携修仙女团新春拜年",
-      "description": "韩立携修仙界女团(紫灵，元瑶，宋玉，柳玉，梅凝，慕沛灵)给各位道友拜年了，量大管饱\nps:原视频清晰度有问题，重新上传了\n除夕通宵爆肝制作，Seedance2.0历时20小时，700积分。希望诸位道友喜欢",
-      "cover": "https://i0.hdslb.com/bfs/archive/6799a33b9ad249da5e502728ce9b8a49bc79ef1e.jpg",
-      "url": "http://www.bilibili.com/video/av116086641000603",
-      "upId": "642313631",
-      "upName": "TL0U",
-      "play": 75236,
-      "pubTime": 1771341738000,
-      "duration": "1:53",
-      "category": "趣味整活",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "自制韩立携修仙女团拜年的MMD二次创作内容",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "recommend",
-      "score": 60,
-      "lane": null,
-      "firstSeenAt": 1788166338588,
-      "lastSeenAt": 1797270974201,
-      "sourceQueries": [
-        "凡人修仙传 MMD 同人动画",
-        "凡人官方二创大会",
-        "韩立 二创",
-        "南宫婉 二创",
-        "凡人修仙传 法宝 功法 人物",
-        "凡人修仙传 二创"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [
-        "uncertain"
-      ],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 75236,
-        "like": 3947,
-        "coin": 698,
-        "favorite": 2460,
-        "reply": 187,
-        "danmaku": 136
-      }
-    },
-    {
       "id": "BV1gGa5zWEUf",
       "bvid": "BV1gGa5zWEUf",
       "title": "凡人修仙传-煞气反噬（1-3） | 韩立归来，元婴中期，震撼天南",
@@ -530,7 +530,7 @@
       "originality": "deep_adaptation",
       "eventTag": null,
       "creatorPotential": "observe",
-      "score": 57,
+      "score": 58,
       "lane": null,
       "firstSeenAt": 1791192844647,
       "lastSeenAt": 1796644818333,
@@ -549,49 +549,6 @@
         "favorite": 771,
         "reply": 294,
         "danmaku": 340
-      }
-    },
-    {
-      "id": "BV1jhBTYJE5x",
-      "bvid": "BV1jhBTYJE5x",
-      "title": "凡人修仙传《念诗之王》",
-      "description": "剪辑素材∶国产动画《凡人修仙传》系列\n剪辑bgm∶《念诗之王》\n\n感谢万维猫动画与粉丝朋友们的支持！\n如果还算喜欢的话求个关注、三连，谢谢大家了～",
-      "cover": "https://i0.hdslb.com/bfs/archive/30bffdaeb51c1cc5576c22278419194367fd977e.jpg",
-      "url": "http://www.bilibili.com/video/av113645891617318",
-      "upId": "299053993",
-      "upName": "凌霄云雨的奇妙剪辑",
-      "play": 59775,
-      "pubTime": 1734099036000,
-      "duration": "2:22",
-      "category": "趣味整活",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "将凡人修仙传内容与《念诗之王》结合的整活二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "recommend",
-      "score": 57,
-      "lane": null,
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 鬼畜 整活",
-        "凡人修仙传 配音 翻唱"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 59775,
-        "like": 0,
-        "coin": 0,
-        "favorite": 774,
-        "reply": 0,
-        "danmaku": 271
       }
     },
     {
@@ -634,48 +591,6 @@
         "favorite": 478,
         "reply": 263,
         "danmaku": 210
-      }
-    },
-    {
-      "id": "BV1nZ4y1r79E",
-      "bvid": "BV1nZ4y1r79E",
-      "title": "用日语配音打开凡人修仙传！",
-      "description": "这番太上头啦！！！赶紧冲了个pv翻配！",
-      "cover": "https://i2.hdslb.com/bfs/archive/3ac9c46b9105dd308367022f7a171226f166f0c5.jpg",
-      "url": "http://www.bilibili.com/video/av382053137",
-      "upId": "1649943",
-      "upName": "老渡鸽",
-      "play": 62031,
-      "pubTime": 1646636885000,
-      "duration": "1:36",
-      "category": "音乐配音",
-      "confidence": 0.9,
-      "classificationSource": "model",
-      "classificationReason": "用日语配音凡人修仙传内容，属于二次创作",
-      "contentNature": "secondary_creation",
-      "originality": "deep_adaptation",
-      "eventTag": null,
-      "creatorPotential": "recommend",
-      "score": 56,
-      "lane": null,
-      "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "legacy-published",
-        "凡人修仙传 配音 翻唱"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "内容可收录，但需人工复核分类或风险",
-      "stats": {
-        "play": 62031,
-        "like": 1524,
-        "coin": 76,
-        "favorite": 97,
-        "reply": 226,
-        "danmaku": 139
       }
     },
     {
@@ -1061,47 +976,6 @@
         "favorite": 2310,
         "reply": 86,
         "danmaku": 121
-      }
-    },
-    {
-      "id": "BV1Z1dSYDE6v",
-      "bvid": "BV1Z1dSYDE6v",
-      "title": "你蹙眉的样子仿佛怀着忧愁，惹人怜惜又引人遐想【韩立个人】",
-      "description": "字素：-叙塘\n歌词排版：有山雾的秋\nBGM：《谪仙》",
-      "cover": "https://i0.hdslb.com/bfs/archive/b166b00e2e062c6e0e3c1106aaf6ce2219c8b10d.jpg",
-      "url": "http://www.bilibili.com/video/av114320000222747",
-      "upId": "4404818",
-      "upName": "噗噗就算噗噗",
-      "play": 73381,
-      "pubTime": 1744384989000,
-      "duration": "2:28",
-      "category": "混剪手书",
-      "confidence": 0.7,
-      "classificationSource": "model",
-      "classificationReason": "制作韩立的个人向剪辑内容",
-      "contentNature": "secondary_creation",
-      "originality": "light_edit",
-      "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 52,
-      "lane": null,
-      "firstSeenAt": 1793613221173,
-      "lastSeenAt": 1794823615019,
-      "sourceQueries": [
-        "凡人修仙传 混剪 手书"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [],
-      "policyReason": "疑似轻度剪辑，需人工确认原创性",
-      "stats": {
-        "play": 73381,
-        "like": 2733,
-        "coin": 949,
-        "favorite": 1995,
-        "reply": 206,
-        "danmaku": 80
       }
     },
     {
@@ -1865,7 +1739,7 @@
       "score": 46,
       "lane": null,
       "firstSeenAt": 1784281357983,
-      "lastSeenAt": 1798392571966,
+      "lastSeenAt": 1798447741124,
       "sourceQueries": [
         "凡人修仙传 混剪 手书"
       ],
