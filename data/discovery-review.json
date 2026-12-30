@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798619689229,
+  "generatedAt": 1798656106947,
   "mode": "fresh",
   "taxonomyVersion": 2,
   "policyVersion": 1,
@@ -15,8 +15,8 @@
     "hidden_gem": [],
     "new_creator_watch": [],
     "archive": [
-      "BV1ffMM6VEb2",
       "BV1LcKS67Efe",
+      "BV1ffMM6VEb2",
       "BV12eE16HEAa",
       "BV1M3TM6WEP6",
       "BV1fyjH6zEdR",
@@ -1352,50 +1352,6 @@
       }
     },
     {
-      "id": "BV1Mc6qBUEuG",
-      "bvid": "BV1Mc6qBUEuG",
-      "title": "众宝在手，修仙我有！《凡人修仙传》的修仙宝物体系",
-      "description": "",
-      "cover": "https://i0.hdslb.com/bfs/archive/e0dfdeb085523c15fce72a0d5dd2f9fcd9b65168.jpg",
-      "url": "http://www.bilibili.com/video/av115984434206341",
-      "upId": "490056685",
-      "upName": "夜半流火",
-      "play": 41713,
-      "pubTime": 1769828400000,
-      "duration": "8:16",
-      "category": "人物志",
-      "confidence": 0.85,
-      "classificationSource": "model",
-      "classificationReason": "围绕凡人修仙传的修仙宝物体系展开的专题内容",
-      "contentNature": "character_or_lore",
-      "originality": "light_edit",
-      "eventTag": null,
-      "creatorPotential": "one_off",
-      "score": 48,
-      "lane": null,
-      "firstSeenAt": 1784526884576,
-      "lastSeenAt": 1796644818333,
-      "sourceQueries": [
-        "凡人修仙传 法宝 功法 人物",
-        "凡人修仙传 人物志 设定"
-      ],
-      "discoveryModes": [
-        "history"
-      ],
-      "riskFlags": [
-        "weak_relevance"
-      ],
-      "policyReason": "疑似轻度剪辑，需人工确认原创性",
-      "stats": {
-        "play": 41713,
-        "like": 845,
-        "coin": 50,
-        "favorite": 484,
-        "reply": 151,
-        "danmaku": 27
-      }
-    },
-    {
       "id": "BV12o4y1U7Mu",
       "bvid": "BV12o4y1U7Mu",
       "title": "一剑诛魔灭仙！！ 韩立最强法宝盘点【凡人修仙传法宝篇】",
@@ -1477,6 +1433,50 @@
         "favorite": 893,
         "reply": 326,
         "danmaku": 480
+      }
+    },
+    {
+      "id": "BV1Mc6qBUEuG",
+      "bvid": "BV1Mc6qBUEuG",
+      "title": "众宝在手，修仙我有！《凡人修仙传》的修仙宝物体系",
+      "description": "",
+      "cover": "https://i0.hdslb.com/bfs/archive/e0dfdeb085523c15fce72a0d5dd2f9fcd9b65168.jpg",
+      "url": "http://www.bilibili.com/video/av115984434206341",
+      "upId": "490056685",
+      "upName": "夜半流火",
+      "play": 41713,
+      "pubTime": 1769828400000,
+      "duration": "8:16",
+      "category": "人物志",
+      "confidence": 0.85,
+      "classificationSource": "model",
+      "classificationReason": "围绕凡人修仙传的修仙宝物体系展开的专题内容",
+      "contentNature": "character_or_lore",
+      "originality": "light_edit",
+      "eventTag": null,
+      "creatorPotential": "one_off",
+      "score": 47,
+      "lane": null,
+      "firstSeenAt": 1784526884576,
+      "lastSeenAt": 1796644818333,
+      "sourceQueries": [
+        "凡人修仙传 法宝 功法 人物",
+        "凡人修仙传 人物志 设定"
+      ],
+      "discoveryModes": [
+        "history"
+      ],
+      "riskFlags": [
+        "weak_relevance"
+      ],
+      "policyReason": "疑似轻度剪辑，需人工确认原创性",
+      "stats": {
+        "play": 41713,
+        "like": 845,
+        "coin": 50,
+        "favorite": 484,
+        "reply": 151,
+        "danmaku": 27
       }
     },
     {
